@@ -82,3 +82,4 @@ def login_user(username: str, password: str, expected_role: str):
             "room": row[4],
         }
     return None
+ 
