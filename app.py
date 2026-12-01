@@ -82,11 +82,12 @@ if st.session_state.user is None:
                 if ok:
                     st.success(msg)
                 else:
-                    st.error(msg)
-if not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user:
-    st.session_state.user = None
-    st.rerun()
-    st.stop()
+                    if not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user:
+                        st.session_state.user = None
+                        st.rerun()
+                        st.error(msg)
+
+st.stop()
 
 # --- LOGGED-IN SIDEBAR BADGE & LOGOUT ---
 current_user = st.session_state.user
