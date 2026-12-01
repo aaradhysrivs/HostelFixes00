@@ -50,6 +50,13 @@ if st.session_state.user is None:
             l_pass = st.text_input("Password", type="password", placeholder="warden123 or student123")
             if st.form_submit_button(f"Login as {role_key}", type="primary"):
                 user = login_user(l_user, l_pass, role_key)
+                if user and "error" in user:
+                    st.error(user["error"])
+                elif user:
+                    st.session_state.user = user
+                    st.rerun()
+                else:
+                    st.error("Invalid username or password.")
                 if user:
                     st.session_state.user = user
                     st.rerun()
@@ -76,7 +83,9 @@ if st.session_state.user is None:
                     st.success(msg)
                 else:
                     st.error(msg)
-
+if not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user:
+    st.session_state.user = None
+    st.rerun()
     st.stop()
 
 # --- LOGGED-IN SIDEBAR BADGE & LOGOUT ---
