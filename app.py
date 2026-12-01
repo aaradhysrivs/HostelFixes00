@@ -29,6 +29,10 @@ init_auth_db()
 
 if "user" not in st.session_state:
     st.session_state.user = None
+elif st.session_state.user is not None and (
+    not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user
+):
+    st.session_state.user = None
 if "student_tickets" not in st.session_state:
     st.session_state.student_tickets = []
 
@@ -91,9 +95,8 @@ st.stop()
 
 # --- LOGGED-IN SIDEBAR BADGE & LOGOUT ---
 current_user = st.session_state.user
-if not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user:
-    st.session_state.user = None
-    st.rerun()
+st.session_state.user = None
+st.rerun()
 
 current_user = st.session_state.user
 with st.sidebar:
