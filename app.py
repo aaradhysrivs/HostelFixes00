@@ -25,6 +25,52 @@ st.set_page_config(
     page_icon="⚡",
     layout="wide",
 )
+
+# --- WCAG ACCESSIBILITY LAYER (CONTRAST, FOCUS RINGS & TOUCH TARGETS) ---
+high_contrast = st.sidebar.toggle(
+    "High-Contrast & Large Text Mode (WCAG AAA)",
+    value=False,
+    help="Switches to pure black/white contrast, 18px base text, and thick focus rings.",
+)
+
+st.markdown(
+    """
+    <style>
+    button:focus-visible, input:focus-visible, select:focus-visible,
+    textarea:focus-visible, [tabindex]:focus-visible, a:focus-visible {
+        outline: 3px solid #FFD166 !important;
+        outline-offset: 2px !important;
+    }
+    .stButton > button, [data-baseweb="tab"] {
+        min-height: 44px !important;
+        font-weight: 600 !important;
+    }
+    .stCaption, [data-testid="stCaptionContainer"] {
+        color: #E2E8F0 !important;
+        font-size: 0.95rem !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+if high_contrast:
+    st.markdown(
+        """
+        <style>
+        html, body, [class*="css"] {
+            font-size: 18px !important;
+            line-height: 1.65 !important;
+        }
+        .stApp, [data-testid="stSidebar"] {
+            background-color: #000000 !important;
+            color: #FFFFFF !important;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
 init_auth_db()
 
 if "user" not in st.session_state:
