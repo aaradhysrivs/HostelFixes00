@@ -61,9 +61,12 @@ def test_inference_speed():
     )
     elapsed = time.perf_counter() - start
     assert elapsed < 0.5, f"Inference too slow: {elapsed:.3f}s"
-    from auth import _hash_password, _verify_password, signup_user, login_user
-from validator import sanitize_text
+    import os
+import sys
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
+from auth import _hash_password, _verify_password, signup_user, login_user
+from validator import sanitize_text
 
 def test_pbkdf2_password_hashing():
     hashed = _hash_password("SecurePass@2026")
