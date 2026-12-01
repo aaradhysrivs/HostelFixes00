@@ -1,0 +1,601 @@
+ticket_id,student_hash,timestamp,block,floor,room,category,complaint_text,assigned_staff,resolution_mins,resolution_note,reopened_within_14d
+HST-1567,6617525e1b40,2026-10-01 20:00,Block C,2,203,Plumbing,Leaking tap in washroom sink,Plumber_2,45,Replaced rubber washer and tightened valve,0
+HST-1395,672dc058f5ab,2026-10-01 21:00,Block B,2,203,Plumbing,Leaking tap in washroom sink,Plumber_2,112,Replaced rubber washer and tightened valve,0
+HST-1128,60b157dc4c64,2026-10-01 22:00,Block C,1,108,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,23,Flushed tap line briefly,1
+HST-1495,f18fb41d5582,2026-10-01 22:00,Block A,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,37,Cleaned corridor and scheduled extra pickup,0
+HST-1585,0f3aa8bdbe94,2026-10-01 23:00,Block C,2,203,Wi-Fi,LAN port not working in room,IT_Tech_2,66,Crimped new RJ45 connector and tested speed,1
+HST-1539,104017fd32e1,2026-10-02 01:00,Block C,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,155,Cleaned corridor and scheduled extra pickup,0
+HST-1022,6fc67e3c4963,2026-10-02 02:00,Block B,3,309,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,8,Reset MCB switch,1
+HST-1336,beb69d800f94,2026-10-02 02:00,Block A,3,302,Mess,Food was served cold at dinner,Mess_Manager,162,Adjusted warmer temperature with mess supervisor,0
+HST-1144,97856b2ad43a,2026-10-02 04:00,Block C,3,303,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,24,Flushed tap line briefly,1
+HST-1391,d579f5b83e6d,2026-10-02 04:00,Block B,3,302,Mess,Food was served cold at dinner,Mess_Manager,152,Adjusted warmer temperature with mess supervisor,0
+HST-1236,8a570f1ec360,2026-10-02 17:00,Block C,1,108,Wi-Fi,LAN port not working in room,IT_Tech_2,43,Crimped new RJ45 connector and tested speed,0
+HST-1339,e4b1d0d1f40b,2026-10-02 18:00,Block A,2,203,Electrical,Tube light flickering in room,Electrician_1,136,Replaced tube light and starter,0
+HST-1218,2aaa96278dbe,2026-10-02 20:00,Block B,1,106,Electrical,Tube light flickering in room,Electrician_1,72,Replaced tube light and starter,0
+HST-1438,3706ff13f3ce,2026-10-02 21:00,Block B,1,109,Carpentry,Study chair leg is loose,Carpenter_1,175,Tightened screws and reinforced joint,0
+HST-1254,232580f17246,2026-10-02 22:00,Block C,3,309,Mess,Food was served cold at dinner,Mess_Manager,109,Adjusted warmer temperature with mess supervisor,0
+HST-1274,b7b7a89a8a5d,2026-10-02 22:00,Block A,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,73,Crimped new RJ45 connector and tested speed,0
+HST-1409,03077c16124f,2026-10-03 00:00,Block B,1,101,Plumbing,Leaking tap in washroom sink,Plumber_2,102,Replaced rubber washer and tightened valve,0
+HST-1222,821731ecf39d,2026-10-03 01:00,Block C,3,304,Mess,Food was served cold at dinner,Mess_Manager,71,Adjusted warmer temperature with mess supervisor,0
+HST-1370,c96b5d21ef36,2026-10-03 02:00,Block B,2,204,Wi-Fi,LAN port not working in room,IT_Tech_2,150,Crimped new RJ45 connector and tested speed,0
+HST-1065,875ee3146299,2026-10-03 05:00,Block A,2,105,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,10,Restarted access point router,0
+HST-1088,286176011118,2026-10-03 06:00,Block A,2,108,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,10,Restarted access point router,0
+HST-1003,bd71c3846561,2026-10-03 16:00,Block B,3,304,Electrical,Lights flickered and entire floor lost power again,Electrician_2,3,Reset MCB switch,1
+HST-1561,3706ff13f3ce,2026-10-03 20:00,Block A,3,302,Carpentry,Study chair leg is loose,Carpenter_1,178,Tightened screws and reinforced joint,0
+HST-1200,d01b8f850490,2026-10-03 22:00,Block C,3,304,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,117,Cleaned corridor and scheduled extra pickup,0
+HST-1015,6cb695f6a93c,2026-10-04 04:00,Block B,3,305,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,5,Reset MCB switch,1
+HST-1063,d6c6c169f99b,2026-10-04 06:00,Block A,2,104,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,10,Restarted access point router,1
+HST-1047,4fb9e9b39639,2026-10-04 16:00,Block B,3,309,Electrical,Lights flickered and entire floor lost power again,Electrician_2,7,Reset MCB switch,1
+HST-1166,6a87fced762d,2026-10-04 16:00,Block C,1,302,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,23,Flushed tap line briefly,1
+HST-1198,94754277788d,2026-10-04 20:00,Block B,3,302,Carpentry,Study chair leg is loose,Carpenter_1,114,Tightened screws and reinforced joint,0
+HST-1217,178ab0fd83c1,2026-10-04 21:00,Block A,2,206,Carpentry,Study chair leg is loose,Carpenter_1,95,Tightened screws and reinforced joint,0
+HST-1469,d01b8f850490,2026-10-04 21:00,Block A,1,109,Carpentry,Study chair leg is loose,Carpenter_1,160,Tightened screws and reinforced joint,0
+HST-1316,99aa15b90e39,2026-10-04 23:00,Block A,2,207,Wi-Fi,LAN port not working in room,IT_Tech_2,177,Crimped new RJ45 connector and tested speed,0
+HST-1294,20caa4006e84,2026-10-05 01:00,Block C,1,108,Carpentry,Study chair leg is loose,Carpenter_1,113,Tightened screws and reinforced joint,0
+HST-1520,ca0a46ccf67f,2026-10-05 01:00,Block A,3,301,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,47,Cleaned corridor and scheduled extra pickup,0
+HST-1485,da2ee91349c2,2026-10-05 02:00,Block C,1,105,Carpentry,Study chair leg is loose,Carpenter_1,130,Tightened screws and reinforced joint,1
+HST-1507,9fe82585e35c,2026-10-05 04:00,Block A,2,202,Mess,Food was served cold at dinner,Mess_Manager,155,Adjusted warmer temperature with mess supervisor,0
+HST-1086,35c2ea82d1d2,2026-10-05 05:00,Block A,1,208,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,11,Restarted access point router,0
+HST-1579,b75c22bf3cfc,2026-10-05 15:00,Block A,1,105,Carpentry,Study chair leg is loose,Carpenter_1,177,Tightened screws and reinforced joint,1
+HST-1153,c10b6e5022cd,2026-10-05 16:00,Block C,3,307,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,17,Flushed tap line briefly,1
+HST-1139,126ed1aeb00e,2026-10-05 17:00,Block C,3,107,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,19,Flushed tap line briefly,1
+HST-1398,bf71f1d368a3,2026-10-05 17:00,Block A,2,204,Electrical,Tube light flickering in room,Electrician_1,167,Replaced tube light and starter,0
+HST-1413,9a86eaca0d31,2026-10-05 19:00,Block C,3,307,Wi-Fi,LAN port not working in room,IT_Tech_2,96,Crimped new RJ45 connector and tested speed,1
+HST-1041,75fabbc60a51,2026-10-05 23:00,Block B,3,302,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,9,Reset MCB switch,1
+HST-1466,60b157dc4c64,2026-10-05 23:00,Block A,3,306,Mess,Food was served cold at dinner,Mess_Manager,158,Adjusted warmer temperature with mess supervisor,0
+HST-1298,e188271627a2,2026-10-06 05:00,Block C,2,202,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,50,Cleaned corridor and scheduled extra pickup,0
+HST-1436,3bf25a31ce61,2026-10-06 17:00,Block B,1,105,Mess,Food was served cold at dinner,Mess_Manager,45,Adjusted warmer temperature with mess supervisor,0
+HST-1183,d0bf67997ace,2026-10-06 19:00,Block A,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,159,Cleaned corridor and scheduled extra pickup,0
+HST-1445,2de9b581c65d,2026-10-06 19:00,Block B,1,103,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,142,Cleaned corridor and scheduled extra pickup,0
+HST-1470,eb400e1ff8dc,2026-10-06 19:00,Block A,2,208,Carpentry,Study chair leg is loose,Carpenter_1,86,Tightened screws and reinforced joint,0
+HST-1493,f285bcf5fed1,2026-10-06 19:00,Block C,3,307,Carpentry,Study chair leg is loose,Carpenter_1,47,Tightened screws and reinforced joint,0
+HST-1174,e5c86f50f5b4,2026-10-06 20:00,Block C,3,203,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,13,Flushed tap line briefly,1
+HST-1531,9e7cb8425876,2026-10-06 20:00,Block B,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,64,Cleaned corridor and scheduled extra pickup,0
+HST-1425,d3b9579f20b2,2026-10-06 23:00,Block B,2,201,Carpentry,Study chair leg is loose,Carpenter_1,129,Tightened screws and reinforced joint,0
+HST-1380,6f760b51c110,2026-10-07 00:00,Block B,1,104,Mess,Food was served cold at dinner,Mess_Manager,109,Adjusted warmer temperature with mess supervisor,1
+HST-1344,7c3ba62485d2,2026-10-07 03:00,Block C,2,205,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,98,Cleaned corridor and scheduled extra pickup,0
+HST-1527,cef9c7c2ce12,2026-10-07 03:00,Block B,1,102,Wi-Fi,LAN port not working in room,IT_Tech_2,60,Crimped new RJ45 connector and tested speed,0
+HST-1112,cae1cf14bdb7,2026-10-07 05:00,Block A,2,109,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,6,Restarted access point router,1
+HST-1104,e8b7be2d4929,2026-10-07 06:00,Block A,1,206,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,8,Restarted access point router,1
+HST-1559,d217802e9795,2026-10-07 15:00,Block A,3,303,Mess,Food was served cold at dinner,Mess_Manager,48,Adjusted warmer temperature with mess supervisor,0
+HST-1449,48ae4a6d13e6,2026-10-07 18:00,Block A,1,104,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,103,Cleaned corridor and scheduled extra pickup,0
+HST-1582,3bf25a31ce61,2026-10-07 19:00,Block B,3,305,Electrical,Tube light flickering in room,Electrician_1,57,Replaced tube light and starter,0
+HST-1515,178ab0fd83c1,2026-10-07 21:00,Block B,1,105,Carpentry,Study chair leg is loose,Carpenter_1,77,Tightened screws and reinforced joint,1
+HST-1543,99aa15b90e39,2026-10-07 21:00,Block C,1,101,Wi-Fi,LAN port not working in room,IT_Tech_2,177,Crimped new RJ45 connector and tested speed,0
+HST-1037,84196ac8705d,2026-10-08 02:00,Block B,3,307,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,6,Reset MCB switch,1
+HST-1123,c83f8faec016,2026-10-08 03:00,Block C,2,308,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,15,Flushed tap line briefly,1
+HST-1136,453da48dc608,2026-10-08 03:00,Block C,3,201,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,24,Flushed tap line briefly,1
+HST-1464,faf3f754a4fa,2026-10-08 04:00,Block C,2,204,Carpentry,Study chair leg is loose,Carpenter_1,76,Tightened screws and reinforced joint,0
+HST-1025,ee75e2041a45,2026-10-08 05:00,Block B,3,309,Electrical,Lights flickered and entire floor lost power again,Electrician_2,8,Reset MCB switch,1
+HST-1057,4c4481fdd6e4,2026-10-08 06:00,Block B,3,302,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,4,Reset MCB switch,1
+HST-1066,dd361ecc94e2,2026-10-08 06:00,Block A,1,108,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,5,Restarted access point router,1
+HST-1221,2689857fcee6,2026-10-08 15:00,Block A,2,207,Carpentry,Study chair leg is loose,Carpenter_1,152,Tightened screws and reinforced joint,1
+HST-1415,7091bf2cf796,2026-10-08 15:00,Block C,1,103,Wi-Fi,LAN port not working in room,IT_Tech_2,37,Crimped new RJ45 connector and tested speed,0
+HST-1439,0f7106352010,2026-10-08 15:00,Block A,1,104,Mess,Food was served cold at dinner,Mess_Manager,68,Adjusted warmer temperature with mess supervisor,0
+HST-1157,a7283bab0538,2026-10-08 16:00,Block C,2,202,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,11,Flushed tap line briefly,1
+HST-1271,42f40c6b5bbc,2026-10-08 21:00,Block B,3,305,Carpentry,Study chair leg is loose,Carpenter_1,41,Tightened screws and reinforced joint,0
+HST-1521,bb31482aba7c,2026-10-08 23:00,Block B,2,208,Mess,Food was served cold at dinner,Mess_Manager,74,Adjusted warmer temperature with mess supervisor,0
+HST-1417,6f760b51c110,2026-10-09 03:00,Block B,3,306,Wi-Fi,LAN port not working in room,IT_Tech_2,144,Crimped new RJ45 connector and tested speed,0
+HST-1365,f579847a1f50,2026-10-09 04:00,Block B,1,103,Carpentry,Study chair leg is loose,Carpenter_1,124,Tightened screws and reinforced joint,0
+HST-1062,e4a99f4f7657,2026-10-09 05:00,Block A,1,209,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,7,Restarted access point router,1
+HST-1356,e188271627a2,2026-10-09 05:00,Block B,2,204,Carpentry,Study chair leg is loose,Carpenter_1,174,Tightened screws and reinforced joint,0
+HST-1106,709e225fc94c,2026-10-09 07:00,Block A,1,104,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,8,Restarted access point router,1
+HST-1408,bd03dbf7e4ac,2026-10-09 21:00,Block B,2,207,Electrical,Tube light flickering in room,Electrician_1,128,Replaced tube light and starter,0
+HST-1598,1a8bdd67c16c,2026-10-09 22:00,Block C,2,209,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,58,Cleaned corridor and scheduled extra pickup,0
+HST-1245,25c23dbaf4d0,2026-10-10 00:00,Block B,3,302,Carpentry,Study chair leg is loose,Carpenter_1,114,Tightened screws and reinforced joint,0
+HST-1590,40c7eb08a450,2026-10-10 01:00,Block B,2,204,Mess,Food was served cold at dinner,Mess_Manager,60,Adjusted warmer temperature with mess supervisor,0
+HST-1306,ba82983f73e8,2026-10-10 02:00,Block B,3,301,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,40,Cleaned corridor and scheduled extra pickup,0
+HST-1434,0f8e93445782,2026-10-10 03:00,Block A,1,102,Plumbing,Leaking tap in washroom sink,Plumber_2,74,Replaced rubber washer and tightened valve,0
+HST-1214,96a1c00c9abe,2026-10-10 04:00,Block A,3,301,Plumbing,Leaking tap in washroom sink,Plumber_2,158,Replaced rubber washer and tightened valve,0
+HST-1054,5475d06d31c3,2026-10-10 06:00,Block B,3,304,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,5,Reset MCB switch,1
+HST-1252,561fec0bf29a,2026-10-10 17:00,Block C,3,306,Plumbing,Leaking tap in washroom sink,Plumber_2,179,Replaced rubber washer and tightened valve,1
+HST-1006,f0bad5223872,2026-10-10 19:00,Block B,3,302,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,9,Reset MCB switch,1
+HST-1249,cd9e9c634703,2026-10-10 19:00,Block A,3,303,Electrical,Tube light flickering in room,Electrician_1,117,Replaced tube light and starter,0
+HST-1058,d27f66b07d10,2026-10-10 20:00,Block B,3,304,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,5,Reset MCB switch,1
+HST-1129,227e6c2edea5,2026-10-10 21:00,Block C,3,207,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,19,Flushed tap line briefly,0
+HST-1177,ba82983f73e8,2026-10-11 00:00,Block C,1,209,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,25,Flushed tap line briefly,1
+HST-1020,4deef22188b7,2026-10-11 02:00,Block B,3,307,Electrical,Lights flickered and entire floor lost power again,Electrician_2,4,Reset MCB switch,1
+HST-1430,832e27ef062a,2026-10-11 02:00,Block B,1,102,Mess,Food was served cold at dinner,Mess_Manager,46,Adjusted warmer temperature with mess supervisor,0
+HST-1195,711b6fa9a02e,2026-10-11 03:00,Block A,3,302,Plumbing,Leaking tap in washroom sink,Plumber_2,80,Replaced rubber washer and tightened valve,0
+HST-1455,0e62b733ebd3,2026-10-11 03:00,Block C,3,309,Plumbing,Leaking tap in washroom sink,Plumber_2,128,Replaced rubber washer and tightened valve,0
+HST-1474,5c051bfd754f,2026-10-11 03:00,Block C,1,102,Carpentry,Study chair leg is loose,Carpenter_1,56,Tightened screws and reinforced joint,0
+HST-1216,b2bb60df8301,2026-10-11 04:00,Block B,3,302,Carpentry,Study chair leg is loose,Carpenter_1,91,Tightened screws and reinforced joint,0
+HST-1079,f4ce15553c50,2026-10-11 07:00,Block A,1,204,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,5,Restarted access point router,0
+HST-1085,9a4caf1d0d95,2026-10-11 07:00,Block A,2,206,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,8,Restarted access point router,1
+HST-1592,b7b7a89a8a5d,2026-10-11 15:00,Block B,2,204,Carpentry,Study chair leg is loose,Carpenter_1,91,Tightened screws and reinforced joint,0
+HST-1419,104017fd32e1,2026-10-11 20:00,Block B,3,305,Electrical,Tube light flickering in room,Electrician_1,61,Replaced tube light and starter,0
+HST-1570,120a6405e727,2026-10-11 21:00,Block A,3,309,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,138,Cleaned corridor and scheduled extra pickup,0
+HST-1548,a5186841167b,2026-10-11 22:00,Block A,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,62,Crimped new RJ45 connector and tested speed,0
+HST-1234,a9d29ec8e669,2026-10-12 02:00,Block C,2,206,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,149,Cleaned corridor and scheduled extra pickup,1
+HST-1381,91c6fffd2289,2026-10-12 03:00,Block C,2,208,Plumbing,Leaking tap in washroom sink,Plumber_2,175,Replaced rubber washer and tightened valve,0
+HST-1290,ac66afc0b1cf,2026-10-12 15:00,Block B,3,306,Wi-Fi,LAN port not working in room,IT_Tech_2,110,Crimped new RJ45 connector and tested speed,0
+HST-1292,4fb9e9b39639,2026-10-12 17:00,Block C,1,106,Mess,Food was served cold at dinner,Mess_Manager,98,Adjusted warmer temperature with mess supervisor,1
+HST-1504,933fdde536b0,2026-10-12 19:00,Block C,3,308,Plumbing,Leaking tap in washroom sink,Plumber_2,67,Replaced rubber washer and tightened valve,0
+HST-1459,f456774f130f,2026-10-13 02:00,Block B,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,180,Crimped new RJ45 connector and tested speed,1
+HST-1180,7c04d7768d6d,2026-10-13 03:00,Block C,3,202,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,14,Flushed tap line briefly,1
+HST-1248,fa1baa47d3d6,2026-10-13 03:00,Block C,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,163,Cleaned corridor and scheduled extra pickup,0
+HST-1227,d7b47d29fcee,2026-10-13 04:00,Block B,3,308,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,157,Cleaned corridor and scheduled extra pickup,0
+HST-1492,26ff26113258,2026-10-13 04:00,Block C,2,209,Mess,Food was served cold at dinner,Mess_Manager,124,Adjusted warmer temperature with mess supervisor,0
+HST-1090,7c45a35054b4,2026-10-13 05:00,Block A,2,108,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,9,Restarted access point router,1
+HST-1328,f1c9ce8eb991,2026-10-13 05:00,Block C,2,201,Wi-Fi,LAN port not working in room,IT_Tech_2,169,Crimped new RJ45 connector and tested speed,1
+HST-1108,7091bf2cf796,2026-10-13 06:00,Block A,1,201,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,5,Restarted access point router,1
+HST-1074,bf1cb2cee010,2026-10-13 07:00,Block A,2,105,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1241,8ae95b0cecc3,2026-10-13 16:00,Block C,2,202,Carpentry,Study chair leg is loose,Carpenter_1,150,Tightened screws and reinforced joint,0
+HST-1588,b45475052831,2026-10-13 16:00,Block C,2,201,Plumbing,Leaking tap in washroom sink,Plumber_2,175,Replaced rubber washer and tightened valve,0
+HST-1500,0009b483786a,2026-10-13 17:00,Block C,2,204,Wi-Fi,LAN port not working in room,IT_Tech_2,49,Crimped new RJ45 connector and tested speed,0
+HST-1146,d708e8ec075a,2026-10-13 20:00,Block C,1,206,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,25,Flushed tap line briefly,1
+HST-1285,97856b2ad43a,2026-10-14 03:00,Block B,3,306,Mess,Food was served cold at dinner,Mess_Manager,108,Adjusted warmer temperature with mess supervisor,0
+HST-1319,bfc59e2c3050,2026-10-14 03:00,Block A,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,90,Cleaned corridor and scheduled extra pickup,0
+HST-1452,2d82a018c59a,2026-10-14 04:00,Block A,3,309,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,114,Cleaned corridor and scheduled extra pickup,0
+HST-1308,848c58f93c87,2026-10-14 05:00,Block A,2,202,Carpentry,Study chair leg is loose,Carpenter_1,43,Tightened screws and reinforced joint,0
+HST-1046,976ce9a879e9,2026-10-14 16:00,Block B,3,309,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,7,Reset MCB switch,1
+HST-1371,c59952f9d81c,2026-10-14 18:00,Block A,3,302,Mess,Food was served cold at dinner,Mess_Manager,61,Adjusted warmer temperature with mess supervisor,0
+HST-1186,38ea811fbaeb,2026-10-14 19:00,Block A,1,103,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,100,Cleaned corridor and scheduled extra pickup,0
+HST-1317,e30b238ae03a,2026-10-14 20:00,Block A,2,202,Mess,Food was served cold at dinner,Mess_Manager,150,Adjusted warmer temperature with mess supervisor,0
+HST-1321,2689857fcee6,2026-10-14 21:00,Block C,3,309,Wi-Fi,LAN port not working in room,IT_Tech_2,117,Crimped new RJ45 connector and tested speed,0
+HST-1162,871d554bddff,2026-10-15 00:00,Block C,2,103,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,10,Flushed tap line briefly,1
+HST-1051,b7b7a89a8a5d,2026-10-15 02:00,Block B,3,304,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,8,Reset MCB switch,1
+HST-1478,2c8fa2798adb,2026-10-15 03:00,Block A,1,103,Mess,Food was served cold at dinner,Mess_Manager,45,Adjusted warmer temperature with mess supervisor,0
+HST-1511,d579f5b83e6d,2026-10-15 03:00,Block B,2,203,Electrical,Tube light flickering in room,Electrician_1,75,Replaced tube light and starter,0
+HST-1220,4d5fb018c8db,2026-10-15 04:00,Block A,2,209,Electrical,Tube light flickering in room,Electrician_1,170,Replaced tube light and starter,0
+HST-1320,00e347581487,2026-10-15 05:00,Block B,1,102,Carpentry,Study chair leg is loose,Carpenter_1,157,Tightened screws and reinforced joint,0
+HST-1208,22743d15a02c,2026-10-15 17:00,Block B,1,102,Carpentry,Study chair leg is loose,Carpenter_1,110,Tightened screws and reinforced joint,0
+HST-1019,2d82a018c59a,2026-10-15 18:00,Block B,3,302,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,7,Reset MCB switch,0
+HST-1172,989a6e75fef3,2026-10-15 20:00,Block C,2,202,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,20,Flushed tap line briefly,1
+HST-1343,5c0a5c2b0955,2026-10-15 20:00,Block B,2,207,Carpentry,Study chair leg is loose,Carpenter_1,145,Tightened screws and reinforced joint,0
+HST-1312,d9edcfc8ab18,2026-10-15 21:00,Block C,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,50,Replaced rubber washer and tightened valve,0
+HST-1286,d2f4ed752d17,2026-10-15 23:00,Block C,3,301,Electrical,Tube light flickering in room,Electrician_1,79,Replaced tube light and starter,0
+HST-1475,0f7106352010,2026-10-15 23:00,Block B,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,168,Cleaned corridor and scheduled extra pickup,0
+HST-1453,16c35c29490b,2026-10-16 00:00,Block A,1,101,Electrical,Tube light flickering in room,Electrician_1,169,Replaced tube light and starter,0
+HST-1460,7c04d7768d6d,2026-10-16 01:00,Block B,3,302,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,162,Cleaned corridor and scheduled extra pickup,0
+HST-1420,227e6c2edea5,2026-10-16 02:00,Block C,1,101,Wi-Fi,LAN port not working in room,IT_Tech_2,46,Crimped new RJ45 connector and tested speed,0
+HST-1518,f18fb41d5582,2026-10-16 02:00,Block A,1,104,Mess,Food was served cold at dinner,Mess_Manager,40,Adjusted warmer temperature with mess supervisor,0
+HST-1010,d81a828ebe46,2026-10-16 04:00,Block B,3,304,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,5,Reset MCB switch,1
+HST-1117,dbac9e1fb7fd,2026-10-16 07:00,Block A,1,101,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,7,Restarted access point router,0
+HST-1490,d3b9579f20b2,2026-10-16 15:00,Block A,1,101,Plumbing,Leaking tap in washroom sink,Plumber_2,127,Replaced rubber washer and tightened valve,0
+HST-1526,a04033e83f6c,2026-10-16 15:00,Block B,2,202,Wi-Fi,LAN port not working in room,IT_Tech_2,63,Crimped new RJ45 connector and tested speed,0
+HST-1239,da603047f562,2026-10-16 16:00,Block C,2,203,Carpentry,Study chair leg is loose,Carpenter_1,162,Tightened screws and reinforced joint,0
+HST-1309,03077c16124f,2026-10-16 18:00,Block C,1,102,Mess,Food was served cold at dinner,Mess_Manager,43,Adjusted warmer temperature with mess supervisor,0
+HST-1333,88f64e5eb2b8,2026-10-16 18:00,Block C,1,109,Electrical,Tube light flickering in room,Electrician_1,99,Replaced tube light and starter,0
+HST-1212,dd361ecc94e2,2026-10-16 19:00,Block A,3,304,Mess,Food was served cold at dinner,Mess_Manager,129,Adjusted warmer temperature with mess supervisor,0
+HST-1035,ee7ba87d7379,2026-10-16 20:00,Block B,3,304,Electrical,Lights flickered and entire floor lost power again,Electrician_2,8,Reset MCB switch,1
+HST-1130,2de9b581c65d,2026-10-16 21:00,Block C,1,309,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,14,Flushed tap line briefly,0
+HST-1223,92dc36ad3d7c,2026-10-17 00:00,Block C,2,203,Electrical,Tube light flickering in room,Electrician_1,56,Replaced tube light and starter,0
+HST-1340,35c2ea82d1d2,2026-10-17 00:00,Block A,3,309,Carpentry,Study chair leg is loose,Carpenter_1,119,Tightened screws and reinforced joint,0
+HST-1310,44d3ec2da21e,2026-10-17 02:00,Block C,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,147,Crimped new RJ45 connector and tested speed,0
+HST-1244,2d82a018c59a,2026-10-17 03:00,Block A,1,101,Electrical,Tube light flickering in room,Electrician_1,127,Replaced tube light and starter,0
+HST-1599,c96b5d21ef36,2026-10-17 04:00,Block A,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,166,Cleaned corridor and scheduled extra pickup,0
+HST-1084,b24b86ec6df4,2026-10-17 06:00,Block A,1,103,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,10,Restarted access point router,1
+HST-1472,8526143335d9,2026-10-17 16:00,Block B,3,309,Mess,Food was served cold at dinner,Mess_Manager,134,Adjusted warmer temperature with mess supervisor,0
+HST-1595,f1b25e57c4ef,2026-10-18 02:00,Block C,1,102,Plumbing,Leaking tap in washroom sink,Plumber_2,54,Replaced rubber washer and tightened valve,0
+HST-1069,4c4481fdd6e4,2026-10-18 05:00,Block A,1,107,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1102,18936330aeb5,2026-10-18 06:00,Block A,2,109,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,9,Restarted access point router,1
+HST-1114,104017fd32e1,2026-10-18 07:00,Block A,1,109,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,6,Restarted access point router,1
+HST-1338,d97aec4b1802,2026-10-18 15:00,Block C,2,205,Wi-Fi,LAN port not working in room,IT_Tech_2,174,Crimped new RJ45 connector and tested speed,0
+HST-1289,77c74e15b07c,2026-10-18 18:00,Block C,2,206,Plumbing,Leaking tap in washroom sink,Plumber_2,76,Replaced rubber washer and tightened valve,0
+HST-1178,5abff11fb31b,2026-10-18 23:00,Block C,3,309,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,17,Flushed tap line briefly,1
+HST-1235,8216289e335d,2026-10-19 01:00,Block C,2,202,Carpentry,Study chair leg is loose,Carpenter_1,138,Tightened screws and reinforced joint,0
+HST-1131,0c927938587f,2026-10-19 02:00,Block C,3,201,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,23,Flushed tap line briefly,1
+HST-1487,92dc36ad3d7c,2026-10-19 02:00,Block B,2,202,Wi-Fi,LAN port not working in room,IT_Tech_2,83,Crimped new RJ45 connector and tested speed,0
+HST-1152,6f1c77668db3,2026-10-19 03:00,Block C,2,206,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,15,Flushed tap line briefly,1
+HST-1232,5f33c74d7476,2026-10-19 03:00,Block B,3,307,Mess,Food was served cold at dinner,Mess_Manager,55,Adjusted warmer temperature with mess supervisor,0
+HST-1083,f1b25e57c4ef,2026-10-19 07:00,Block A,1,208,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,12,Restarted access point router,1
+HST-1099,d579f5b83e6d,2026-10-19 07:00,Block A,2,207,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,13,Restarted access point router,1
+HST-1107,bfc59e2c3050,2026-10-19 07:00,Block A,2,104,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1119,2d82a018c59a,2026-10-19 07:00,Block A,2,101,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,13,Restarted access point router,1
+HST-1190,e8b7be2d4929,2026-10-19 16:00,Block C,2,201,Wi-Fi,LAN port not working in room,IT_Tech_2,118,Crimped new RJ45 connector and tested speed,0
+HST-1471,26ff26113258,2026-10-19 16:00,Block A,3,302,Plumbing,Leaking tap in washroom sink,Plumber_2,113,Replaced rubber washer and tightened valve,0
+HST-1525,d6c6c169f99b,2026-10-19 17:00,Block C,2,209,Carpentry,Study chair leg is loose,Carpenter_1,162,Tightened screws and reinforced joint,0
+HST-1151,e2d633d46c2f,2026-10-19 19:00,Block C,1,109,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,23,Flushed tap line briefly,1
+HST-1528,47b6333bf59e,2026-10-19 19:00,Block A,2,201,Wi-Fi,LAN port not working in room,IT_Tech_2,60,Crimped new RJ45 connector and tested speed,0
+HST-1127,8eb74c434f7f,2026-10-19 21:00,Block C,1,304,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,25,Flushed tap line briefly,1
+HST-1259,62ee659a6914,2026-10-19 21:00,Block A,1,107,Plumbing,Leaking tap in washroom sink,Plumber_2,98,Replaced rubber washer and tightened valve,0
+HST-1565,661297361323,2026-10-19 22:00,Block C,1,102,Plumbing,Leaking tap in washroom sink,Plumber_2,82,Replaced rubber washer and tightened valve,0
+HST-1263,f2216b6e26d0,2026-10-19 23:00,Block C,2,202,Wi-Fi,LAN port not working in room,IT_Tech_2,145,Crimped new RJ45 connector and tested speed,0
+HST-1410,09629ca18148,2026-10-20 01:00,Block B,3,309,Electrical,Tube light flickering in room,Electrician_1,141,Replaced tube light and starter,0
+HST-1560,96a1c00c9abe,2026-10-20 01:00,Block B,1,103,Plumbing,Leaking tap in washroom sink,Plumber_2,50,Replaced rubber washer and tightened valve,0
+HST-1250,d81a828ebe46,2026-10-20 04:00,Block B,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,85,Replaced rubber washer and tightened valve,0
+HST-1367,678000e24ede,2026-10-20 15:00,Block B,1,102,Mess,Food was served cold at dinner,Mess_Manager,40,Adjusted warmer temperature with mess supervisor,0
+HST-1375,7a9a1d006aa9,2026-10-20 16:00,Block A,1,106,Carpentry,Study chair leg is loose,Carpenter_1,71,Tightened screws and reinforced joint,0
+HST-1278,ee75e2041a45,2026-10-20 18:00,Block B,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,88,Replaced rubber washer and tightened valve,0
+HST-1350,2d82a018c59a,2026-10-20 19:00,Block A,2,203,Plumbing,Leaking tap in washroom sink,Plumber_2,51,Replaced rubber washer and tightened valve,0
+HST-1354,8e213ab0b9af,2026-10-20 20:00,Block C,1,104,Wi-Fi,LAN port not working in room,IT_Tech_2,157,Crimped new RJ45 connector and tested speed,0
+HST-1522,eb400e1ff8dc,2026-10-20 21:00,Block C,1,102,Wi-Fi,LAN port not working in room,IT_Tech_2,168,Crimped new RJ45 connector and tested speed,0
+HST-1346,86e5d4a86fca,2026-10-20 22:00,Block A,1,105,Electrical,Tube light flickering in room,Electrician_1,61,Replaced tube light and starter,0
+HST-1229,3dbf5dfa7dcb,2026-10-20 23:00,Block A,2,209,Plumbing,Leaking tap in washroom sink,Plumber_2,156,Replaced rubber washer and tightened valve,0
+HST-1205,9a86eaca0d31,2026-10-21 01:00,Block A,2,207,Wi-Fi,LAN port not working in room,IT_Tech_2,68,Crimped new RJ45 connector and tested speed,0
+HST-1087,455244ca9dc4,2026-10-21 06:00,Block A,1,204,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,11,Restarted access point router,1
+HST-1095,ab43582d4220,2026-10-21 07:00,Block A,2,102,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,15,Restarted access point router,1
+HST-1233,d81a828ebe46,2026-10-21 16:00,Block C,2,206,Plumbing,Leaking tap in washroom sink,Plumber_2,110,Replaced rubber washer and tightened valve,0
+HST-1197,bc8d25a31929,2026-10-21 17:00,Block B,3,302,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,155,Cleaned corridor and scheduled extra pickup,0
+HST-1258,6617525e1b40,2026-10-21 18:00,Block C,1,102,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,103,Cleaned corridor and scheduled extra pickup,0
+HST-1372,91c6fffd2289,2026-10-21 18:00,Block A,2,202,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,102,Cleaned corridor and scheduled extra pickup,0
+HST-1540,f45cce5a7e7c,2026-10-21 18:00,Block A,2,205,Plumbing,Leaking tap in washroom sink,Plumber_2,47,Replaced rubber washer and tightened valve,0
+HST-1465,c6b09cdad476,2026-10-21 19:00,Block B,1,102,Electrical,Tube light flickering in room,Electrician_1,122,Replaced tube light and starter,0
+HST-1553,2de9b581c65d,2026-10-21 23:00,Block C,3,307,Wi-Fi,LAN port not working in room,IT_Tech_2,98,Crimped new RJ45 connector and tested speed,0
+HST-1563,f3f33f5af816,2026-10-21 23:00,Block B,3,301,Mess,Food was served cold at dinner,Mess_Manager,99,Adjusted warmer temperature with mess supervisor,0
+HST-1373,c3d70c466a37,2026-10-22 00:00,Block C,3,307,Mess,Food was served cold at dinner,Mess_Manager,64,Adjusted warmer temperature with mess supervisor,0
+HST-1501,a5186841167b,2026-10-22 01:00,Block B,3,301,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,162,Cleaned corridor and scheduled extra pickup,0
+HST-1257,69e089431360,2026-10-22 02:00,Block B,3,307,Plumbing,Leaking tap in washroom sink,Plumber_2,68,Replaced rubber washer and tightened valve,0
+HST-1182,c8ec1dfce89d,2026-10-22 03:00,Block B,3,302,Carpentry,Study chair leg is loose,Carpenter_1,48,Tightened screws and reinforced joint,0
+HST-1070,cef9c7c2ce12,2026-10-22 06:00,Block A,1,204,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1073,5c0a5c2b0955,2026-10-22 06:00,Block A,1,107,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,9,Restarted access point router,1
+HST-1023,29d80f3b32a9,2026-10-22 17:00,Block B,3,303,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,5,Reset MCB switch,1
+HST-1288,989a6e75fef3,2026-10-22 19:00,Block C,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,169,Cleaned corridor and scheduled extra pickup,0
+HST-1499,95b2f1e11f3d,2026-10-22 19:00,Block B,1,106,Electrical,Tube light flickering in room,Electrician_1,105,Replaced tube light and starter,0
+HST-1547,9fe82585e35c,2026-10-22 20:00,Block A,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,175,Crimped new RJ45 connector and tested speed,0
+HST-1571,86e5d4a86fca,2026-10-22 20:00,Block A,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,90,Replaced rubber washer and tightened valve,0
+HST-1509,bd03dbf7e4ac,2026-10-22 21:00,Block A,1,108,Plumbing,Leaking tap in washroom sink,Plumber_2,71,Replaced rubber washer and tightened valve,0
+HST-1039,ca0a46ccf67f,2026-10-23 04:00,Block B,3,304,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,9,Reset MCB switch,1
+HST-1399,f403c7d93216,2026-10-23 04:00,Block A,3,307,Electrical,Tube light flickering in room,Electrician_1,68,Replaced tube light and starter,0
+HST-1061,376b38662edc,2026-10-23 05:00,Block A,1,209,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,15,Restarted access point router,1
+HST-1072,ea7cf4517055,2026-10-23 07:00,Block A,1,209,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,10,Restarted access point router,1
+HST-1262,871d554bddff,2026-10-23 15:00,Block A,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,161,Replaced rubber washer and tightened valve,0
+HST-1149,88f64e5eb2b8,2026-10-23 17:00,Block C,2,303,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,16,Flushed tap line briefly,0
+HST-1443,efcd13ff70bd,2026-10-23 18:00,Block B,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,106,Crimped new RJ45 connector and tested speed,0
+HST-1461,59456a91aedd,2026-10-23 20:00,Block A,1,102,Wi-Fi,LAN port not working in room,IT_Tech_2,120,Crimped new RJ45 connector and tested speed,0
+HST-1145,95b2f1e11f3d,2026-10-23 23:00,Block C,2,305,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,19,Flushed tap line briefly,0
+HST-1279,d8c6631a2e53,2026-10-23 23:00,Block B,2,205,Mess,Food was served cold at dinner,Mess_Manager,108,Adjusted warmer temperature with mess supervisor,0
+HST-1277,a25262c07319,2026-10-24 01:00,Block B,3,305,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,158,Cleaned corridor and scheduled extra pickup,0
+HST-1428,a4b13550d7d9,2026-10-24 01:00,Block A,3,301,Electrical,Tube light flickering in room,Electrician_1,120,Replaced tube light and starter,1
+HST-1230,b74f12fe4e4b,2026-10-24 04:00,Block A,2,201,Wi-Fi,LAN port not working in room,IT_Tech_2,119,Crimped new RJ45 connector and tested speed,0
+HST-1384,25c23dbaf4d0,2026-10-24 04:00,Block B,2,208,Electrical,Tube light flickering in room,Electrician_1,65,Replaced tube light and starter,0
+HST-1007,d27f66b07d10,2026-10-24 05:00,Block B,3,305,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,5,Reset MCB switch,1
+HST-1092,5475d06d31c3,2026-10-24 05:00,Block A,1,104,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,15,Restarted access point router,0
+HST-1556,74c6a9bf3ee0,2026-10-24 05:00,Block B,3,303,Wi-Fi,LAN port not working in room,IT_Tech_2,80,Crimped new RJ45 connector and tested speed,0
+HST-1105,f45cce5a7e7c,2026-10-24 06:00,Block A,2,205,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,13,Restarted access point router,1
+HST-1207,b150886b00b0,2026-10-24 15:00,Block B,3,305,Wi-Fi,LAN port not working in room,IT_Tech_2,81,Crimped new RJ45 connector and tested speed,0
+HST-1191,b2bb60df8301,2026-10-24 16:00,Block B,3,302,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,97,Cleaned corridor and scheduled extra pickup,0
+HST-1160,a9d29ec8e669,2026-10-24 17:00,Block C,1,202,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,24,Flushed tap line briefly,1
+HST-1396,5f33c74d7476,2026-10-24 19:00,Block A,3,306,Carpentry,Study chair leg is loose,Carpenter_1,77,Tightened screws and reinforced joint,1
+HST-1237,c8ec1dfce89d,2026-10-24 21:00,Block C,2,201,Plumbing,Leaking tap in washroom sink,Plumber_2,74,Replaced rubber washer and tightened valve,0
+HST-1334,3d541a8e0c20,2026-10-24 21:00,Block B,1,104,Carpentry,Study chair leg is loose,Carpenter_1,92,Tightened screws and reinforced joint,0
+HST-1167,3706ff13f3ce,2026-10-24 22:00,Block C,3,101,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,13,Flushed tap line briefly,1
+HST-1431,ab061677272a,2026-10-24 22:00,Block B,3,302,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,59,Cleaned corridor and scheduled extra pickup,0
+HST-1126,f1b25e57c4ef,2026-10-24 23:00,Block C,2,104,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,25,Flushed tap line briefly,1
+HST-1026,df4840f5a6c4,2026-10-25 04:00,Block B,3,309,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,4,Reset MCB switch,1
+HST-1098,7091bf2cf796,2026-10-25 07:00,Block A,1,203,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,12,Restarted access point router,0
+HST-1566,5abff11fb31b,2026-10-25 15:00,Block C,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,177,Crimped new RJ45 connector and tested speed,0
+HST-1407,da021789de22,2026-10-25 16:00,Block A,2,208,Electrical,Tube light flickering in room,Electrician_1,53,Replaced tube light and starter,0
+HST-1210,f08bd6a5fd60,2026-10-25 17:00,Block A,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,77,Cleaned corridor and scheduled extra pickup,0
+HST-1562,cef9c7c2ce12,2026-10-25 18:00,Block C,3,305,Wi-Fi,LAN port not working in room,IT_Tech_2,47,Crimped new RJ45 connector and tested speed,0
+HST-1204,bb31482aba7c,2026-10-25 19:00,Block C,3,303,Electrical,Tube light flickering in room,Electrician_1,120,Replaced tube light and starter,0
+HST-1574,df4840f5a6c4,2026-10-25 19:00,Block B,1,105,Carpentry,Study chair leg is loose,Carpenter_1,41,Tightened screws and reinforced joint,0
+HST-1044,989a6e75fef3,2026-10-25 20:00,Block B,3,305,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,9,Reset MCB switch,1
+HST-1225,bb31482aba7c,2026-10-25 20:00,Block A,3,301,Mess,Food was served cold at dinner,Mess_Manager,126,Adjusted warmer temperature with mess supervisor,0
+HST-1404,5abff11fb31b,2026-10-25 20:00,Block C,3,306,Electrical,Tube light flickering in room,Electrician_1,70,Replaced tube light and starter,0
+HST-1580,2f29008aaac7,2026-10-25 22:00,Block B,2,207,Plumbing,Leaking tap in washroom sink,Plumber_2,145,Replaced rubber washer and tightened valve,0
+HST-1508,ee75e2041a45,2026-10-25 23:00,Block A,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,48,Cleaned corridor and scheduled extra pickup,0
+HST-1021,0e6bf0a80760,2026-10-26 01:00,Block B,3,305,Electrical,Lights flickered and entire floor lost power again,Electrician_2,6,Reset MCB switch,0
+HST-1206,c83f8faec016,2026-10-26 01:00,Block B,3,303,Electrical,Tube light flickering in room,Electrician_1,169,Replaced tube light and starter,0
+HST-1345,9fe82585e35c,2026-10-26 02:00,Block B,1,103,Electrical,Tube light flickering in room,Electrician_1,134,Replaced tube light and starter,0
+HST-1502,c82a4cfbfe15,2026-10-26 02:00,Block B,2,204,Carpentry,Study chair leg is loose,Carpenter_1,122,Tightened screws and reinforced joint,0
+HST-1314,f84a487ca70e,2026-10-26 03:00,Block C,3,306,Carpentry,Study chair leg is loose,Carpenter_1,141,Tightened screws and reinforced joint,0
+HST-1091,bb31482aba7c,2026-10-26 06:00,Block A,1,201,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,11,Restarted access point router,1
+HST-1101,c97787f0c882,2026-10-26 06:00,Block A,2,108,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,5,Restarted access point router,1
+HST-1302,d7970b0148e1,2026-10-26 19:00,Block C,1,104,Carpentry,Study chair leg is loose,Carpenter_1,53,Tightened screws and reinforced joint,1
+HST-1389,1170b61f64fd,2026-10-26 22:00,Block A,3,305,Carpentry,Study chair leg is loose,Carpenter_1,141,Tightened screws and reinforced joint,0
+HST-1390,f67153b975a1,2026-10-26 23:00,Block C,1,105,Electrical,Tube light flickering in room,Electrician_1,129,Replaced tube light and starter,0
+HST-1456,453da48dc608,2026-10-27 00:00,Block C,3,306,Carpentry,Study chair leg is loose,Carpenter_1,112,Tightened screws and reinforced joint,0
+HST-1124,989a6e75fef3,2026-10-27 03:00,Block C,1,205,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,11,Flushed tap line briefly,1
+HST-1362,f45cce5a7e7c,2026-10-27 03:00,Block C,3,307,Wi-Fi,LAN port not working in room,IT_Tech_2,62,Crimped new RJ45 connector and tested speed,1
+HST-1192,f4fb0cc2135b,2026-10-27 04:00,Block C,1,106,Mess,Food was served cold at dinner,Mess_Manager,91,Adjusted warmer temperature with mess supervisor,0
+HST-1280,69e089431360,2026-10-27 04:00,Block C,2,203,Wi-Fi,LAN port not working in room,IT_Tech_2,109,Crimped new RJ45 connector and tested speed,1
+HST-1541,eb29adeb7c21,2026-10-27 04:00,Block C,2,202,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,152,Cleaned corridor and scheduled extra pickup,0
+HST-1111,a2108d929a30,2026-10-27 06:00,Block A,1,103,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,6,Restarted access point router,0
+HST-1435,91251702df3d,2026-10-27 16:00,Block B,2,206,Mess,Food was served cold at dinner,Mess_Manager,88,Adjusted warmer temperature with mess supervisor,0
+HST-1325,b920dc732039,2026-10-27 19:00,Block C,3,304,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,119,Cleaned corridor and scheduled extra pickup,0
+HST-1483,2de9b581c65d,2026-10-27 19:00,Block C,2,208,Carpentry,Study chair leg is loose,Carpenter_1,156,Tightened screws and reinforced joint,1
+HST-1301,e188271627a2,2026-10-27 22:00,Block A,3,301,Mess,Food was served cold at dinner,Mess_Manager,178,Adjusted warmer temperature with mess supervisor,0
+HST-1360,c82a4cfbfe15,2026-10-27 23:00,Block C,3,306,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,172,Cleaned corridor and scheduled extra pickup,0
+HST-1558,ab061677272a,2026-10-28 01:00,Block C,3,309,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,108,Cleaned corridor and scheduled extra pickup,0
+HST-1523,c6b09cdad476,2026-10-28 04:00,Block C,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,65,Cleaned corridor and scheduled extra pickup,0
+HST-1587,bbc598ac0940,2026-10-28 05:00,Block B,1,109,Wi-Fi,LAN port not working in room,IT_Tech_2,71,Crimped new RJ45 connector and tested speed,0
+HST-1115,dd361ecc94e2,2026-10-28 06:00,Block A,2,104,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1171,40c7eb08a450,2026-10-28 15:00,Block C,3,304,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,13,Flushed tap line briefly,1
+HST-1383,976ce9a879e9,2026-10-28 16:00,Block C,1,104,Mess,Food was served cold at dinner,Mess_Manager,111,Adjusted warmer temperature with mess supervisor,0
+HST-1369,4f56319fc6eb,2026-10-28 22:00,Block B,3,307,Plumbing,Leaking tap in washroom sink,Plumber_2,82,Replaced rubber washer and tightened valve,0
+HST-1122,706515688fbf,2026-10-29 00:00,Block C,2,207,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,25,Flushed tap line briefly,1
+HST-1512,5abff11fb31b,2026-10-29 01:00,Block A,3,307,Electrical,Tube light flickering in room,Electrician_1,144,Replaced tube light and starter,0
+HST-1577,c6b09cdad476,2026-10-29 04:00,Block A,3,304,Wi-Fi,LAN port not working in room,IT_Tech_2,172,Crimped new RJ45 connector and tested speed,0
+HST-1071,455244ca9dc4,2026-10-29 05:00,Block A,1,207,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,13,Restarted access point router,0
+HST-1169,c4cd5d17575e,2026-10-29 15:00,Block C,3,102,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,12,Flushed tap line briefly,1
+HST-1473,376b38662edc,2026-10-29 15:00,Block B,1,108,Mess,Food was served cold at dinner,Mess_Manager,154,Adjusted warmer temperature with mess supervisor,0
+HST-1201,9e7cb8425876,2026-10-29 16:00,Block A,1,102,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,164,Cleaned corridor and scheduled extra pickup,0
+HST-1040,7a9a1d006aa9,2026-10-29 18:00,Block B,3,305,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,6,Reset MCB switch,1
+HST-1256,283ced655d58,2026-10-29 21:00,Block A,1,108,Wi-Fi,LAN port not working in room,IT_Tech_2,87,Crimped new RJ45 connector and tested speed,0
+HST-1202,f84a487ca70e,2026-10-29 22:00,Block A,3,309,Electrical,Tube light flickering in room,Electrician_1,75,Replaced tube light and starter,0
+HST-1247,4deef22188b7,2026-10-29 22:00,Block C,1,109,Carpentry,Study chair leg is loose,Carpenter_1,123,Tightened screws and reinforced joint,0
+HST-1575,44d3ec2da21e,2026-10-29 22:00,Block C,3,305,Carpentry,Study chair leg is loose,Carpenter_1,84,Tightened screws and reinforced joint,0
+HST-1281,6f1c77668db3,2026-10-30 01:00,Block A,2,208,Wi-Fi,LAN port not working in room,IT_Tech_2,89,Crimped new RJ45 connector and tested speed,0
+HST-1441,fdddfaa5e271,2026-10-30 03:00,Block A,3,302,Electrical,Tube light flickering in room,Electrician_1,119,Replaced tube light and starter,0
+HST-1055,c41954e04c21,2026-10-30 05:00,Block B,3,305,Electrical,Lights flickered and entire floor lost power again,Electrician_2,7,Reset MCB switch,0
+HST-1113,5abff11fb31b,2026-10-30 06:00,Block A,2,102,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,14,Restarted access point router,1
+HST-1497,c10b6e5022cd,2026-10-30 19:00,Block B,1,109,Mess,Food was served cold at dinner,Mess_Manager,136,Adjusted warmer temperature with mess supervisor,0
+HST-1414,8a570f1ec360,2026-10-31 00:00,Block B,1,101,Electrical,Tube light flickering in room,Electrician_1,114,Replaced tube light and starter,0
+HST-1011,d074b764cf26,2026-10-31 02:00,Block B,3,303,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,9,Reset MCB switch,1
+HST-1357,0447ea4559ea,2026-10-31 02:00,Block A,3,308,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,109,Cleaned corridor and scheduled extra pickup,0
+HST-1516,38f453fa2041,2026-10-31 02:00,Block B,2,209,Electrical,Tube light flickering in room,Electrician_1,121,Replaced tube light and starter,0
+HST-1189,c2bce6811d64,2026-10-31 05:00,Block B,1,106,Electrical,Tube light flickering in room,Electrician_1,144,Replaced tube light and starter,0
+HST-1296,989a6e75fef3,2026-10-31 17:00,Block A,1,106,Plumbing,Leaking tap in washroom sink,Plumber_2,141,Replaced rubber washer and tightened valve,0
+HST-1043,6cb695f6a93c,2026-10-31 19:00,Block B,3,301,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,9,Reset MCB switch,1
+HST-1366,da2ee91349c2,2026-10-31 20:00,Block A,3,302,Mess,Food was served cold at dinner,Mess_Manager,147,Adjusted warmer temperature with mess supervisor,0
+HST-1421,2de9b581c65d,2026-10-31 20:00,Block A,1,103,Electrical,Tube light flickering in room,Electrician_1,80,Replaced tube light and starter,0
+HST-1276,ab43582d4220,2026-10-31 23:00,Block B,3,306,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,79,Cleaned corridor and scheduled extra pickup,0
+HST-1351,c2bce6811d64,2026-11-01 03:00,Block B,2,206,Carpentry,Study chair leg is loose,Carpenter_1,99,Tightened screws and reinforced joint,0
+HST-1110,0b387b636258,2026-11-01 06:00,Block A,1,208,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,10,Restarted access point router,0
+HST-1078,d3b9579f20b2,2026-11-01 07:00,Block A,2,107,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,6,Restarted access point router,1
+HST-1261,706515688fbf,2026-11-01 15:00,Block B,2,207,Mess,Food was served cold at dinner,Mess_Manager,164,Adjusted warmer temperature with mess supervisor,0
+HST-1551,f84011d1e298,2026-11-01 15:00,Block C,1,101,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,176,Cleaned corridor and scheduled extra pickup,0
+HST-1027,b150886b00b0,2026-11-01 16:00,Block B,3,305,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,3,Reset MCB switch,1
+HST-1535,4f08b545653f,2026-11-01 16:00,Block A,2,208,Wi-Fi,LAN port not working in room,IT_Tech_2,46,Crimped new RJ45 connector and tested speed,1
+HST-1358,9fe82585e35c,2026-11-01 17:00,Block B,3,305,Electrical,Tube light flickering in room,Electrician_1,96,Replaced tube light and starter,0
+HST-1510,5f40b0df1ae2,2026-11-01 20:00,Block A,1,103,Wi-Fi,LAN port not working in room,IT_Tech_2,115,Crimped new RJ45 connector and tested speed,0
+HST-1517,f4ce15553c50,2026-11-01 20:00,Block A,2,204,Wi-Fi,LAN port not working in room,IT_Tech_2,77,Crimped new RJ45 connector and tested speed,0
+HST-1591,c83f8faec016,2026-11-01 22:00,Block A,2,205,Electrical,Tube light flickering in room,Electrician_1,74,Replaced tube light and starter,0
+HST-1185,0e557b1638c0,2026-11-01 23:00,Block C,3,305,Wi-Fi,LAN port not working in room,IT_Tech_2,46,Crimped new RJ45 connector and tested speed,0
+HST-1270,e188271627a2,2026-11-02 02:00,Block C,3,305,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,156,Cleaned corridor and scheduled extra pickup,0
+HST-1143,4f56319fc6eb,2026-11-02 04:00,Block C,2,305,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,14,Flushed tap line briefly,1
+HST-1048,efcd13ff70bd,2026-11-02 17:00,Block B,3,302,Electrical,Lights flickered and entire floor lost power again,Electrician_2,9,Reset MCB switch,1
+HST-1311,09c04c5a2f9d,2026-11-02 19:00,Block A,1,106,Plumbing,Leaking tap in washroom sink,Plumber_2,117,Replaced rubber washer and tightened valve,0
+HST-1447,c3d70c466a37,2026-11-02 20:00,Block B,3,305,Mess,Food was served cold at dinner,Mess_Manager,81,Adjusted warmer temperature with mess supervisor,1
+HST-1489,8ae95b0cecc3,2026-11-02 21:00,Block B,3,309,Electrical,Tube light flickering in room,Electrician_1,180,Replaced tube light and starter,1
+HST-1491,37192dd94724,2026-11-02 21:00,Block B,2,202,Carpentry,Study chair leg is loose,Carpenter_1,42,Tightened screws and reinforced joint,0
+HST-1330,75a6c011dc5e,2026-11-02 22:00,Block A,1,101,Plumbing,Leaking tap in washroom sink,Plumber_2,158,Replaced rubber washer and tightened valve,0
+HST-1332,9a86eaca0d31,2026-11-03 04:00,Block B,1,107,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,80,Cleaned corridor and scheduled extra pickup,0
+HST-1076,561fec0bf29a,2026-11-03 06:00,Block A,1,209,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,7,Restarted access point router,1
+HST-1181,ab43582d4220,2026-11-03 18:00,Block A,3,307,Electrical,Tube light flickering in room,Electrician_1,151,Replaced tube light and starter,0
+HST-1246,b35307250114,2026-11-03 21:00,Block C,2,207,Wi-Fi,LAN port not working in room,IT_Tech_2,53,Crimped new RJ45 connector and tested speed,0
+HST-1032,b05ee313882f,2026-11-03 23:00,Block B,3,304,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,3,Reset MCB switch,1
+HST-1406,227e6c2edea5,2026-11-04 00:00,Block B,1,104,Wi-Fi,LAN port not working in room,IT_Tech_2,135,Crimped new RJ45 connector and tested speed,0
+HST-1537,76a47a3f222d,2026-11-04 02:00,Block B,3,302,Wi-Fi,LAN port not working in room,IT_Tech_2,145,Crimped new RJ45 connector and tested speed,0
+HST-1030,11884801823b,2026-11-04 05:00,Block B,3,304,Electrical,Lights flickered and entire floor lost power again,Electrician_2,7,Reset MCB switch,1
+HST-1303,5475d06d31c3,2026-11-04 15:00,Block C,1,108,Carpentry,Study chair leg is loose,Carpenter_1,43,Tightened screws and reinforced joint,0
+HST-1581,8526143335d9,2026-11-04 15:00,Block C,1,102,Mess,Food was served cold at dinner,Mess_Manager,46,Adjusted warmer temperature with mess supervisor,0
+HST-1158,989a6e75fef3,2026-11-04 16:00,Block C,2,309,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,22,Flushed tap line briefly,1
+HST-1008,d81a828ebe46,2026-11-04 17:00,Block B,3,309,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,6,Reset MCB switch,1
+HST-1299,cd9e9c634703,2026-11-04 17:00,Block A,3,306,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,168,Cleaned corridor and scheduled extra pickup,0
+HST-1513,1831ccd39a20,2026-11-04 18:00,Block A,1,106,Mess,Food was served cold at dinner,Mess_Manager,38,Adjusted warmer temperature with mess supervisor,0
+HST-1018,98c4fb4e8c5f,2026-11-04 20:00,Block B,3,307,Electrical,Lights flickered and entire floor lost power again,Electrician_2,8,Reset MCB switch,1
+HST-1307,d0c9e7307698,2026-11-04 21:00,Block C,3,307,Mess,Food was served cold at dinner,Mess_Manager,93,Adjusted warmer temperature with mess supervisor,0
+HST-1597,33f92c54cdd1,2026-11-04 22:00,Block B,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,128,Cleaned corridor and scheduled extra pickup,0
+HST-1224,94754277788d,2026-11-04 23:00,Block A,3,309,Carpentry,Study chair leg is loose,Carpenter_1,40,Tightened screws and reinforced joint,0
+HST-1411,62ee659a6914,2026-11-04 23:00,Block A,3,303,Mess,Food was served cold at dinner,Mess_Manager,106,Adjusted warmer temperature with mess supervisor,0
+HST-1586,c155c91076dd,2026-11-04 23:00,Block C,2,205,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,88,Cleaned corridor and scheduled extra pickup,0
+HST-1013,f08bd6a5fd60,2026-11-05 03:00,Block B,3,308,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,4,Reset MCB switch,1
+HST-1029,fdddfaa5e271,2026-11-05 04:00,Block B,3,308,Electrical,Lights flickered and entire floor lost power again,Electrician_2,4,Reset MCB switch,1
+HST-1042,60b157dc4c64,2026-11-05 05:00,Block B,3,304,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,3,Reset MCB switch,1
+HST-1089,bf71f1d368a3,2026-11-05 05:00,Block A,1,107,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,11,Restarted access point router,0
+HST-1594,e2d633d46c2f,2026-11-05 16:00,Block B,2,202,Carpentry,Study chair leg is loose,Carpenter_1,106,Tightened screws and reinforced joint,0
+HST-1377,2ac64440b412,2026-11-05 17:00,Block C,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,70,Crimped new RJ45 connector and tested speed,0
+HST-1004,45ba1b83c6a1,2026-11-05 19:00,Block B,3,309,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,8,Reset MCB switch,1
+HST-1156,e30b238ae03a,2026-11-05 19:00,Block C,1,308,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,17,Flushed tap line briefly,1
+HST-1265,1619b0bdd836,2026-11-05 19:00,Block A,2,207,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,164,Cleaned corridor and scheduled extra pickup,0
+HST-1331,a04033e83f6c,2026-11-05 21:00,Block A,3,301,Electrical,Tube light flickering in room,Electrician_1,170,Replaced tube light and starter,0
+HST-1480,67faa9c167a7,2026-11-05 21:00,Block A,2,206,Electrical,Tube light flickering in room,Electrician_1,105,Replaced tube light and starter,0
+HST-1175,bd14b823fd4a,2026-11-05 22:00,Block C,1,206,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,20,Flushed tap line briefly,0
+HST-1347,9c5f0a58da06,2026-11-05 23:00,Block B,2,207,Plumbing,Leaking tap in washroom sink,Plumber_2,61,Replaced rubber washer and tightened valve,1
+HST-1405,b00fabd52f7e,2026-11-06 00:00,Block A,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,41,Crimped new RJ45 connector and tested speed,0
+HST-1326,c7403ba54f73,2026-11-06 01:00,Block A,2,206,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,100,Cleaned corridor and scheduled extra pickup,0
+HST-1572,873626c0419a,2026-11-06 04:00,Block C,2,201,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,64,Cleaned corridor and scheduled extra pickup,0
+HST-1349,c7dc210d036b,2026-11-06 05:00,Block A,3,309,Mess,Food was served cold at dinner,Mess_Manager,78,Adjusted warmer temperature with mess supervisor,0
+HST-1064,f67153b975a1,2026-11-06 06:00,Block A,1,103,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,14,Restarted access point router,0
+HST-1082,2ca4b279873a,2026-11-06 06:00,Block A,2,205,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,7,Restarted access point router,0
+HST-1028,1831ccd39a20,2026-11-06 17:00,Block B,3,308,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,3,Reset MCB switch,0
+HST-1272,d8c6631a2e53,2026-11-06 18:00,Block C,3,301,Carpentry,Study chair leg is loose,Carpenter_1,157,Tightened screws and reinforced joint,0
+HST-1387,821731ecf39d,2026-11-06 19:00,Block B,2,202,Wi-Fi,LAN port not working in room,IT_Tech_2,69,Crimped new RJ45 connector and tested speed,0
+HST-1386,d0c9e7307698,2026-11-06 20:00,Block A,1,105,Plumbing,Leaking tap in washroom sink,Plumber_2,172,Replaced rubber washer and tightened valve,0
+HST-1376,11884801823b,2026-11-06 21:00,Block C,1,103,Mess,Food was served cold at dinner,Mess_Manager,159,Adjusted warmer temperature with mess supervisor,0
+HST-1442,662cafb84585,2026-11-06 21:00,Block A,1,107,Mess,Food was served cold at dinner,Mess_Manager,162,Adjusted warmer temperature with mess supervisor,1
+HST-1142,beb69d800f94,2026-11-07 00:00,Block C,1,107,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,15,Flushed tap line briefly,1
+HST-1036,c7dc210d036b,2026-11-07 01:00,Block B,3,308,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,6,Reset MCB switch,1
+HST-1418,c2bce6811d64,2026-11-07 01:00,Block B,3,308,Electrical,Tube light flickering in room,Electrician_1,151,Replaced tube light and starter,0
+HST-1600,757584e3f04d,2026-11-07 01:00,Block A,3,308,Plumbing,Leaking tap in washroom sink,Plumber_2,126,Replaced rubber washer and tightened valve,1
+HST-1450,c3d70c466a37,2026-11-07 04:00,Block A,1,106,Wi-Fi,LAN port not working in room,IT_Tech_2,79,Crimped new RJ45 connector and tested speed,0
+HST-1476,eb29adeb7c21,2026-11-07 05:00,Block C,2,208,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,111,Cleaned corridor and scheduled extra pickup,1
+HST-1477,0009b483786a,2026-11-07 05:00,Block A,3,303,Wi-Fi,LAN port not working in room,IT_Tech_2,65,Crimped new RJ45 connector and tested speed,0
+HST-1016,709e225fc94c,2026-11-07 06:00,Block B,3,304,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,8,Reset MCB switch,1
+HST-1005,8b0ca1ddf6f7,2026-11-07 20:00,Block B,3,303,Electrical,Sudden power cut in corridor and room sockets,Electrician_2,9,Reset MCB switch,1
+HST-1300,706515688fbf,2026-11-07 22:00,Block A,3,309,Wi-Fi,LAN port not working in room,IT_Tech_2,149,Crimped new RJ45 connector and tested speed,0
+HST-1481,875ee3146299,2026-11-07 23:00,Block C,3,307,Electrical,Tube light flickering in room,Electrician_1,63,Replaced tube light and starter,0
+HST-1033,cd21b65c1a9b,2026-11-08 00:00,Block B,3,304,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,4,Reset MCB switch,1
+HST-1432,0f7106352010,2026-11-08 00:00,Block B,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,68,Crimped new RJ45 connector and tested speed,0
+HST-1385,21f90c83abaa,2026-11-08 02:00,Block A,3,307,Plumbing,Leaking tap in washroom sink,Plumber_2,77,Replaced rubber washer and tightened valve,0
+HST-1482,453da48dc608,2026-11-08 03:00,Block C,3,302,Plumbing,Leaking tap in washroom sink,Plumber_2,179,Replaced rubber washer and tightened valve,0
+HST-1164,757584e3f04d,2026-11-08 14:00,Block C,1,305,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,18,Flushed tap line briefly,1
+HST-1524,d7b47d29fcee,2026-11-08 18:00,Block B,1,105,Electrical,Tube light flickering in room,Electrician_1,168,Replaced tube light and starter,0
+HST-1348,5970ae929c1b,2026-11-09 00:00,Block C,1,107,Carpentry,Study chair leg is loose,Carpenter_1,38,Tightened screws and reinforced joint,0
+HST-1352,58bb97d11060,2026-11-09 00:00,Block C,2,208,Wi-Fi,LAN port not working in room,IT_Tech_2,62,Crimped new RJ45 connector and tested speed,0
+HST-1342,c96b5d21ef36,2026-11-09 03:00,Block A,2,207,Plumbing,Leaking tap in washroom sink,Plumber_2,118,Replaced rubber washer and tightened valve,1
+HST-1467,29d80f3b32a9,2026-11-09 05:00,Block C,1,103,Mess,Food was served cold at dinner,Mess_Manager,48,Adjusted warmer temperature with mess supervisor,0
+HST-1120,706515688fbf,2026-11-09 06:00,Block A,1,105,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,5,Restarted access point router,1
+HST-1118,97856b2ad43a,2026-11-09 07:00,Block A,2,108,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,14,Restarted access point router,1
+HST-1050,48ae4a6d13e6,2026-11-09 17:00,Block B,3,309,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,6,Reset MCB switch,0
+HST-1426,47b6333bf59e,2026-11-09 18:00,Block B,3,306,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,161,Cleaned corridor and scheduled extra pickup,0
+HST-1269,f08bd6a5fd60,2026-11-09 20:00,Block A,2,207,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,111,Cleaned corridor and scheduled extra pickup,0
+HST-1534,d7b47d29fcee,2026-11-09 21:00,Block B,1,106,Wi-Fi,LAN port not working in room,IT_Tech_2,42,Crimped new RJ45 connector and tested speed,0
+HST-1444,f5a936b9025c,2026-11-10 00:00,Block A,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,162,Replaced rubber washer and tightened valve,0
+HST-1484,4deef22188b7,2026-11-10 00:00,Block B,1,107,Carpentry,Study chair leg is loose,Carpenter_1,44,Tightened screws and reinforced joint,0
+HST-1053,1619b0bdd836,2026-11-10 01:00,Block B,3,309,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,3,Reset MCB switch,1
+HST-1093,4f50b2beaab1,2026-11-10 05:00,Block A,2,104,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,8,Restarted access point router,1
+HST-1573,fc70825e9554,2026-11-10 05:00,Block A,3,304,Mess,Food was served cold at dinner,Mess_Manager,45,Adjusted warmer temperature with mess supervisor,0
+HST-1009,b150886b00b0,2026-11-10 06:00,Block B,3,304,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,9,Reset MCB switch,1
+HST-1034,03077c16124f,2026-11-10 16:00,Block B,3,301,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,4,Reset MCB switch,1
+HST-1193,f84011d1e298,2026-11-10 16:00,Block A,3,309,Plumbing,Leaking tap in washroom sink,Plumber_2,84,Replaced rubber washer and tightened valve,0
+HST-1001,d5c475f35274,2026-11-10 17:00,Block B,3,305,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,3,Reset MCB switch,1
+HST-1283,e67ffe7c3d09,2026-11-10 18:00,Block C,1,102,Wi-Fi,LAN port not working in room,IT_Tech_2,140,Crimped new RJ45 connector and tested speed,0
+HST-1251,c96b5d21ef36,2026-11-10 19:00,Block B,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,58,Cleaned corridor and scheduled extra pickup,0
+HST-1544,227e6c2edea5,2026-11-10 19:00,Block C,3,309,Electrical,Tube light flickering in room,Electrician_1,87,Replaced tube light and starter,0
+HST-1170,d217802e9795,2026-11-10 23:00,Block C,3,305,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,20,Flushed tap line briefly,1
+HST-1313,5339e0807a01,2026-11-11 01:00,Block C,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,161,Cleaned corridor and scheduled extra pickup,1
+HST-1440,c155c91076dd,2026-11-11 01:00,Block B,3,305,Mess,Food was served cold at dinner,Mess_Manager,54,Adjusted warmer temperature with mess supervisor,1
+HST-1014,16c35c29490b,2026-11-11 03:00,Block B,3,306,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,7,Reset MCB switch,1
+HST-1503,da2ee91349c2,2026-11-11 03:00,Block C,3,306,Plumbing,Leaking tap in washroom sink,Plumber_2,164,Replaced rubber washer and tightened valve,0
+HST-1550,74c6a9bf3ee0,2026-11-11 04:00,Block B,1,102,Electrical,Tube light flickering in room,Electrician_1,150,Replaced tube light and starter,0
+HST-1059,0926274d88d4,2026-11-11 05:00,Block B,3,308,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,5,Reset MCB switch,0
+HST-1096,5c051bfd754f,2026-11-11 05:00,Block A,2,101,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,6,Restarted access point router,1
+HST-1150,bc8d25a31929,2026-11-11 14:00,Block C,1,306,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,19,Flushed tap line briefly,1
+HST-1168,faf3f754a4fa,2026-11-11 14:00,Block C,2,202,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,11,Flushed tap line briefly,1
+HST-1137,dd361ecc94e2,2026-11-11 16:00,Block C,2,207,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,12,Flushed tap line briefly,0
+HST-1402,bc8d25a31929,2026-11-11 17:00,Block A,3,306,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,89,Cleaned corridor and scheduled extra pickup,0
+HST-1494,c10b6e5022cd,2026-11-11 18:00,Block A,1,104,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,103,Cleaned corridor and scheduled extra pickup,0
+HST-1161,3dbf5dfa7dcb,2026-11-11 19:00,Block C,2,102,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,11,Flushed tap line briefly,1
+HST-1322,7acb94d85cd7,2026-11-11 20:00,Block B,3,305,Mess,Food was served cold at dinner,Mess_Manager,127,Adjusted warmer temperature with mess supervisor,0
+HST-1379,2cdf7bdbad64,2026-11-11 22:00,Block C,3,308,Mess,Food was served cold at dinner,Mess_Manager,141,Adjusted warmer temperature with mess supervisor,0
+HST-1017,4c4481fdd6e4,2026-11-11 23:00,Block B,3,303,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,4,Reset MCB switch,1
+HST-1253,a2108d929a30,2026-11-12 03:00,Block A,1,105,Electrical,Tube light flickering in room,Electrician_1,88,Replaced tube light and starter,0
+HST-1589,96a1c00c9abe,2026-11-12 16:00,Block A,2,202,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,85,Cleaned corridor and scheduled extra pickup,0
+HST-1173,b920dc732039,2026-11-12 18:00,Block C,3,202,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,21,Flushed tap line briefly,0
+HST-1012,3d2f3f00b9b6,2026-11-12 20:00,Block B,3,302,Electrical,Lights flickered and entire floor lost power again,Electrician_2,8,Reset MCB switch,1
+HST-1226,c6b09cdad476,2026-11-13 01:00,Block A,3,306,Carpentry,Study chair leg is loose,Carpenter_1,69,Tightened screws and reinforced joint,1
+HST-1361,84196ac8705d,2026-11-13 01:00,Block A,1,103,Electrical,Tube light flickering in room,Electrician_1,46,Replaced tube light and starter,0
+HST-1530,beb69d800f94,2026-11-13 01:00,Block A,1,106,Electrical,Tube light flickering in room,Electrician_1,126,Replaced tube light and starter,0
+HST-1538,8526143335d9,2026-11-13 01:00,Block B,2,207,Plumbing,Leaking tap in washroom sink,Plumber_2,73,Replaced rubber washer and tightened valve,0
+HST-1052,91c6fffd2289,2026-11-13 02:00,Block B,3,306,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,5,Reset MCB switch,1
+HST-1135,c97787f0c882,2026-11-13 02:00,Block C,1,109,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,14,Flushed tap line briefly,1
+HST-1179,f285bcf5fed1,2026-11-13 03:00,Block C,1,205,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,18,Flushed tap line briefly,1
+HST-1097,94754277788d,2026-11-13 06:00,Block A,2,107,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,6,Restarted access point router,1
+HST-1081,7df532d969f3,2026-11-13 07:00,Block A,2,209,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,13,Restarted access point router,0
+HST-1514,f1b25e57c4ef,2026-11-13 15:00,Block A,1,104,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,92,Cleaned corridor and scheduled extra pickup,0
+HST-1155,a53f5e39b69a,2026-11-13 18:00,Block C,2,104,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,22,Flushed tap line briefly,1
+HST-1403,bd71c3846561,2026-11-13 22:00,Block B,3,302,Plumbing,Leaking tap in washroom sink,Plumber_2,60,Replaced rubber washer and tightened valve,0
+HST-1266,20caa4006e84,2026-11-14 00:00,Block B,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,59,Cleaned corridor and scheduled extra pickup,0
+HST-1305,df4840f5a6c4,2026-11-14 01:00,Block B,1,103,Mess,Food was served cold at dinner,Mess_Manager,124,Adjusted warmer temperature with mess supervisor,0
+HST-1211,64eb1bfaa27c,2026-11-14 02:00,Block B,2,208,Electrical,Tube light flickering in room,Electrician_1,107,Replaced tube light and starter,0
+HST-1505,67f548ba9d3b,2026-11-14 05:00,Block C,1,102,Wi-Fi,LAN port not working in room,IT_Tech_2,91,Crimped new RJ45 connector and tested speed,0
+HST-1462,21f90c83abaa,2026-11-14 16:00,Block A,1,105,Carpentry,Study chair leg is loose,Carpenter_1,62,Tightened screws and reinforced joint,0
+HST-1147,561fec0bf29a,2026-11-14 18:00,Block C,2,201,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,10,Flushed tap line briefly,0
+HST-1031,4f0e8923a613,2026-11-14 19:00,Block B,3,307,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,8,Reset MCB switch,1
+HST-1282,2fb7e69eea45,2026-11-14 19:00,Block B,3,302,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,96,Cleaned corridor and scheduled extra pickup,0
+HST-1451,62d015703439,2026-11-14 20:00,Block B,3,301,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,125,Cleaned corridor and scheduled extra pickup,0
+HST-1364,c50a718d6f5c,2026-11-14 23:00,Block C,3,306,Mess,Food was served cold at dinner,Mess_Manager,41,Adjusted warmer temperature with mess supervisor,0
+HST-1468,d8c6631a2e53,2026-11-14 23:00,Block A,2,209,Plumbing,Leaking tap in washroom sink,Plumber_2,102,Replaced rubber washer and tightened valve,0
+HST-1397,09c04c5a2f9d,2026-11-15 03:00,Block B,3,307,Wi-Fi,LAN port not working in room,IT_Tech_2,58,Crimped new RJ45 connector and tested speed,0
+HST-1433,976ce9a879e9,2026-11-15 04:00,Block B,2,206,Carpentry,Study chair leg is loose,Carpenter_1,116,Tightened screws and reinforced joint,0
+HST-1532,4fb9e9b39639,2026-11-15 04:00,Block B,2,207,Mess,Food was served cold at dinner,Mess_Manager,77,Adjusted warmer temperature with mess supervisor,0
+HST-1109,873626c0419a,2026-11-15 05:00,Block A,2,101,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,15,Restarted access point router,1
+HST-1116,3bf25a31ce61,2026-11-15 06:00,Block A,1,204,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,6,Restarted access point router,1
+HST-1080,871d554bddff,2026-11-15 07:00,Block A,1,108,Wi-Fi,Internet speed dropped to zero at night in Block A,IT_Tech_1,12,Restarted access point router,0
+HST-1557,bfc59e2c3050,2026-11-15 16:00,Block C,2,206,Wi-Fi,LAN port not working in room,IT_Tech_2,178,Crimped new RJ45 connector and tested speed,0
+HST-1437,1600e4d0e1ce,2026-11-15 18:00,Block A,1,107,Carpentry,Study chair leg is loose,Carpenter_1,166,Tightened screws and reinforced joint,1
+HST-1268,26ff26113258,2026-11-15 20:00,Block A,1,109,Electrical,Tube light flickering in room,Electrician_1,151,Replaced tube light and starter,0
+HST-1496,fd60a3551763,2026-11-16 01:00,Block B,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,131,Cleaned corridor and scheduled extra pickup,0
+HST-1519,a7283bab0538,2026-11-16 01:00,Block A,2,207,Plumbing,Leaking tap in washroom sink,Plumber_2,100,Replaced rubber washer and tightened valve,0
+HST-1546,d074b764cf26,2026-11-16 01:00,Block C,2,208,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,64,Cleaned corridor and scheduled extra pickup,0
+HST-1243,76a47a3f222d,2026-11-16 02:00,Block B,1,103,Carpentry,Study chair leg is loose,Carpenter_1,127,Tightened screws and reinforced joint,0
+HST-1555,5c0a5c2b0955,2026-11-16 02:00,Block C,2,204,Wi-Fi,LAN port not working in room,IT_Tech_2,86,Crimped new RJ45 connector and tested speed,0
+HST-1564,e30b238ae03a,2026-11-16 02:00,Block A,3,306,Mess,Food was served cold at dinner,Mess_Manager,174,Adjusted warmer temperature with mess supervisor,0
+HST-1140,a9d29ec8e669,2026-11-16 03:00,Block C,1,305,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,13,Flushed tap line briefly,1
+HST-1536,6f0006b643dc,2026-11-16 04:00,Block B,1,109,Wi-Fi,LAN port not working in room,IT_Tech_2,179,Crimped new RJ45 connector and tested speed,0
+HST-1176,b00fabd52f7e,2026-11-16 14:00,Block C,2,202,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,19,Flushed tap line briefly,1
+HST-1038,33f92c54cdd1,2026-11-16 16:00,Block B,3,302,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,8,Reset MCB switch,1
+HST-1159,40c7eb08a450,2026-11-16 16:00,Block C,1,207,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,23,Flushed tap line briefly,1
+HST-1341,1a8bdd67c16c,2026-11-16 16:00,Block A,3,306,Wi-Fi,LAN port not working in room,IT_Tech_2,48,Crimped new RJ45 connector and tested speed,0
+HST-1429,c6b09cdad476,2026-11-16 19:00,Block B,3,304,Wi-Fi,LAN port not working in room,IT_Tech_2,170,Crimped new RJ45 connector and tested speed,0
+HST-1260,00e347581487,2026-11-16 20:00,Block B,3,303,Plumbing,Leaking tap in washroom sink,Plumber_2,162,Replaced rubber washer and tightened valve,0
+HST-1463,59456a91aedd,2026-11-16 21:00,Block B,2,207,Electrical,Tube light flickering in room,Electrician_1,161,Replaced tube light and starter,0
+HST-1304,bd2fe67f78fc,2026-11-17 01:00,Block A,3,306,Plumbing,Leaking tap in washroom sink,Plumber_2,132,Replaced rubber washer and tightened valve,0
+HST-1400,4935dc2d6ee0,2026-11-17 03:00,Block B,1,102,Plumbing,Leaking tap in washroom sink,Plumber_2,115,Replaced rubber washer and tightened valve,0
+HST-1045,eb400e1ff8dc,2026-11-17 04:00,Block B,3,308,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,7,Reset MCB switch,1
+HST-1024,376b38662edc,2026-11-17 06:00,Block B,3,309,Electrical,Electricity keeps going out in Block B third floor,Electrician_2,8,Reset MCB switch,1
+HST-1103,0f3aa8bdbe94,2026-11-17 06:00,Block A,1,208,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,12,Restarted access point router,0
+HST-1002,d5c475f35274,2026-11-17 17:00,Block B,3,309,Electrical,"Power tripped again in room, fan and lights dead",Electrician_2,8,Reset MCB switch,1
+HST-1187,e2d633d46c2f,2026-11-17 21:00,Block A,2,203,Electrical,Tube light flickering in room,Electrician_1,132,Replaced tube light and starter,0
+HST-1231,1bdc81ac2bc0,2026-11-17 22:00,Block B,2,206,Carpentry,Study chair leg is loose,Carpenter_1,82,Tightened screws and reinforced joint,0
+HST-1327,3d541a8e0c20,2026-11-17 22:00,Block C,3,303,Mess,Food was served cold at dinner,Mess_Manager,125,Adjusted warmer temperature with mess supervisor,0
+HST-1363,cae1cf14bdb7,2026-11-17 23:00,Block A,3,304,Carpentry,Study chair leg is loose,Carpenter_1,149,Tightened screws and reinforced joint,0
+HST-1422,f58a7b4e374b,2026-11-18 01:00,Block C,3,304,Electrical,Tube light flickering in room,Electrician_1,117,Replaced tube light and starter,0
+HST-1355,9fe82585e35c,2026-11-18 02:00,Block B,2,208,Mess,Food was served cold at dinner,Mess_Manager,97,Adjusted warmer temperature with mess supervisor,0
+HST-1329,99aa15b90e39,2026-11-18 15:00,Block C,1,103,Electrical,Tube light flickering in room,Electrician_1,94,Replaced tube light and starter,1
+HST-1335,60b157dc4c64,2026-11-18 15:00,Block C,3,307,Electrical,Tube light flickering in room,Electrician_1,132,Replaced tube light and starter,0
+HST-1394,c079b93d71c1,2026-11-18 15:00,Block B,3,302,Mess,Food was served cold at dinner,Mess_Manager,152,Adjusted warmer temperature with mess supervisor,1
+HST-1121,824028147150,2026-11-18 16:00,Block C,3,205,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,25,Flushed tap line briefly,0
+HST-1238,c4937cb4a248,2026-11-18 16:00,Block B,2,203,Carpentry,Study chair leg is loose,Carpenter_1,170,Tightened screws and reinforced joint,0
+HST-1267,a5460a77936c,2026-11-18 17:00,Block C,2,209,Carpentry,Study chair leg is loose,Carpenter_1,137,Tightened screws and reinforced joint,0
+HST-1293,c83f8faec016,2026-11-18 19:00,Block A,2,205,Mess,Food was served cold at dinner,Mess_Manager,37,Adjusted warmer temperature with mess supervisor,0
+HST-1264,b2328f1fe157,2026-11-18 21:00,Block C,2,201,Carpentry,Study chair leg is loose,Carpenter_1,137,Tightened screws and reinforced joint,1
+HST-1133,d3b9579f20b2,2026-11-18 22:00,Block C,2,104,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,22,Flushed tap line briefly,1
+HST-1184,6fc67e3c4963,2026-11-18 23:00,Block B,1,106,Mess,Food was served cold at dinner,Mess_Manager,145,Adjusted warmer temperature with mess supervisor,0
+HST-1315,26ff26113258,2026-11-18 23:00,Block B,1,104,Carpentry,Study chair leg is loose,Carpenter_1,92,Tightened screws and reinforced joint,0
+HST-1488,75a6c011dc5e,2026-11-18 23:00,Block C,2,201,Mess,Food was served cold at dinner,Mess_Manager,166,Adjusted warmer temperature with mess supervisor,0
+HST-1196,bfc59e2c3050,2026-11-19 00:00,Block B,2,208,Wi-Fi,LAN port not working in room,IT_Tech_2,179,Crimped new RJ45 connector and tested speed,0
+HST-1427,f5a936b9025c,2026-11-19 03:00,Block C,3,303,Plumbing,Leaking tap in washroom sink,Plumber_2,36,Replaced rubber washer and tightened valve,0
+HST-1284,591d0dcf14c2,2026-11-19 17:00,Block A,3,309,Mess,Food was served cold at dinner,Mess_Manager,75,Adjusted warmer temperature with mess supervisor,0
+HST-1213,d7b47d29fcee,2026-11-19 19:00,Block B,2,207,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,163,Cleaned corridor and scheduled extra pickup,0
+HST-1240,c41954e04c21,2026-11-19 19:00,Block A,2,208,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,89,Cleaned corridor and scheduled extra pickup,0
+HST-1295,71ac41eeb4ee,2026-11-19 19:00,Block C,3,302,Wi-Fi,LAN port not working in room,IT_Tech_2,110,Crimped new RJ45 connector and tested speed,0
+HST-1125,48ae4a6d13e6,2026-11-19 20:00,Block C,3,207,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,10,Flushed tap line briefly,1
+HST-1203,6f0006b643dc,2026-11-19 20:00,Block B,2,201,Carpentry,Study chair leg is loose,Carpenter_1,120,Tightened screws and reinforced joint,1
+HST-1228,c82a4cfbfe15,2026-11-19 22:00,Block A,3,305,Plumbing,Leaking tap in washroom sink,Plumber_2,86,Replaced rubber washer and tightened valve,1
+HST-1382,b2328f1fe157,2026-11-19 23:00,Block A,2,209,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,45,Cleaned corridor and scheduled extra pickup,0
+HST-1576,cb5c77761821,2026-11-19 23:00,Block A,1,101,Electrical,Tube light flickering in room,Electrician_1,51,Replaced tube light and starter,0
+HST-1275,3b50e0afe5a1,2026-11-20 00:00,Block B,3,301,Plumbing,Leaking tap in washroom sink,Plumber_2,70,Replaced rubber washer and tightened valve,0
+HST-1148,cf872dc00ce8,2026-11-20 01:00,Block C,3,205,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,11,Flushed tap line briefly,1
+HST-1273,7c45a35054b4,2026-11-20 04:00,Block C,3,303,Wi-Fi,LAN port not working in room,IT_Tech_2,97,Crimped new RJ45 connector and tested speed,1
+HST-1401,873626c0419a,2026-11-20 04:00,Block A,2,203,Carpentry,Study chair leg is loose,Carpenter_1,71,Tightened screws and reinforced joint,1
+HST-1552,661297361323,2026-11-20 05:00,Block B,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,67,Cleaned corridor and scheduled extra pickup,0
+HST-1568,f1b25e57c4ef,2026-11-20 05:00,Block C,1,105,Carpentry,Study chair leg is loose,Carpenter_1,160,Tightened screws and reinforced joint,0
+HST-1068,8526143335d9,2026-11-20 06:00,Block A,2,201,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,10,Restarted access point router,0
+HST-1094,cf872dc00ce8,2026-11-20 06:00,Block A,1,105,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,7,Restarted access point router,1
+HST-1141,15b4496976a6,2026-11-20 14:00,Block C,2,203,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,19,Flushed tap line briefly,1
+HST-1154,4c4481fdd6e4,2026-11-20 20:00,Block C,3,108,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,10,Flushed tap line briefly,1
+HST-1458,ba82983f73e8,2026-11-20 20:00,Block C,3,303,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,131,Cleaned corridor and scheduled extra pickup,0
+HST-1359,1619b0bdd836,2026-11-20 21:00,Block C,2,208,Plumbing,Leaking tap in washroom sink,Plumber_2,157,Replaced rubber washer and tightened valve,0
+HST-1287,efcd13ff70bd,2026-11-20 22:00,Block A,2,205,Plumbing,Leaking tap in washroom sink,Plumber_2,44,Replaced rubber washer and tightened valve,1
+HST-1392,3dbf5dfa7dcb,2026-11-20 23:00,Block B,1,104,Wi-Fi,LAN port not working in room,IT_Tech_2,144,Crimped new RJ45 connector and tested speed,0
+HST-1457,9619eb895371,2026-11-21 01:00,Block C,2,206,Plumbing,Leaking tap in washroom sink,Plumber_2,79,Replaced rubber washer and tightened valve,0
+HST-1569,b7ce092da11b,2026-11-21 02:00,Block B,1,109,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,91,Cleaned corridor and scheduled extra pickup,0
+HST-1584,e4a99f4f7657,2026-11-21 03:00,Block C,2,205,Plumbing,Leaking tap in washroom sink,Plumber_2,71,Replaced rubber washer and tightened valve,0
+HST-1416,d8c6631a2e53,2026-11-21 04:00,Block C,3,305,Carpentry,Study chair leg is loose,Carpenter_1,77,Tightened screws and reinforced joint,0
+HST-1067,35756f441a3d,2026-11-21 05:00,Block A,1,206,Wi-Fi,"Router blinking red near corridor, Wi-Fi disconnecting every minute",IT_Tech_1,8,Restarted access point router,0
+HST-1506,f45cce5a7e7c,2026-11-21 05:00,Block B,2,206,Wi-Fi,LAN port not working in room,IT_Tech_2,101,Crimped new RJ45 connector and tested speed,0
+HST-1075,40c7eb08a450,2026-11-21 07:00,Block A,2,208,Wi-Fi,Cannot connect to hostel Wi-Fi during night hours,IT_Tech_1,14,Restarted access point router,1
+HST-1368,d5c475f35274,2026-11-21 17:00,Block A,3,304,Wi-Fi,LAN port not working in room,IT_Tech_2,167,Crimped new RJ45 connector and tested speed,0
+HST-1412,91251702df3d,2026-11-21 17:00,Block C,1,106,Electrical,Tube light flickering in room,Electrician_1,135,Replaced tube light and starter,0
+HST-1454,0c927938587f,2026-11-21 17:00,Block C,1,103,Carpentry,Study chair leg is loose,Carpenter_1,117,Tightened screws and reinforced joint,1
+HST-1554,2fb7e69eea45,2026-11-21 17:00,Block B,2,207,Carpentry,Study chair leg is loose,Carpenter_1,166,Tightened screws and reinforced joint,0
+HST-1424,c079b93d71c1,2026-11-21 23:00,Block A,1,107,Electrical,Tube light flickering in room,Electrician_1,52,Replaced tube light and starter,0
+HST-1446,680f441a9ae7,2026-11-21 23:00,Block A,3,307,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,126,Cleaned corridor and scheduled extra pickup,0
+HST-1242,b24b86ec6df4,2026-11-22 01:00,Block B,1,106,Wi-Fi,LAN port not working in room,IT_Tech_2,51,Crimped new RJ45 connector and tested speed,0
+HST-1529,b7b7a89a8a5d,2026-11-22 01:00,Block B,2,207,Electrical,Tube light flickering in room,Electrician_1,64,Replaced tube light and starter,0
+HST-1056,f2216b6e26d0,2026-11-22 02:00,Block B,3,309,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,7,Reset MCB switch,0
+HST-1323,dd361ecc94e2,2026-11-22 02:00,Block B,1,106,Mess,Food was served cold at dinner,Mess_Manager,87,Adjusted warmer temperature with mess supervisor,0
+HST-1255,c7403ba54f73,2026-11-22 03:00,Block B,1,107,Carpentry,Study chair leg is loose,Carpenter_1,111,Tightened screws and reinforced joint,0
+HST-1448,832e27ef062a,2026-11-22 03:00,Block A,1,101,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,155,Cleaned corridor and scheduled extra pickup,0
+HST-1545,ba82983f73e8,2026-11-22 15:00,Block B,2,208,Mess,Food was served cold at dinner,Mess_Manager,119,Adjusted warmer temperature with mess supervisor,0
+HST-1423,d01b8f850490,2026-11-22 16:00,Block B,2,206,Wi-Fi,LAN port not working in room,IT_Tech_2,65,Crimped new RJ45 connector and tested speed,0
+HST-1578,ab061677272a,2026-11-22 16:00,Block B,3,303,Wi-Fi,LAN port not working in room,IT_Tech_2,41,Crimped new RJ45 connector and tested speed,0
+HST-1297,cc22333a8922,2026-11-22 18:00,Block C,3,304,Mess,Food was served cold at dinner,Mess_Manager,55,Adjusted warmer temperature with mess supervisor,0
+HST-1596,00eefd6977b0,2026-11-23 00:00,Block C,1,107,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,89,Cleaned corridor and scheduled extra pickup,0
+HST-1194,6424ff2fc58b,2026-11-23 01:00,Block B,3,304,Carpentry,Study chair leg is loose,Carpenter_1,61,Tightened screws and reinforced joint,0
+HST-1374,1419e38a558b,2026-11-23 01:00,Block C,1,105,Mess,Food was served cold at dinner,Mess_Manager,56,Adjusted warmer temperature with mess supervisor,0
+HST-1479,6424ff2fc58b,2026-11-23 01:00,Block B,1,105,Wi-Fi,LAN port not working in room,IT_Tech_2,116,Crimped new RJ45 connector and tested speed,0
+HST-1583,6f760b51c110,2026-11-23 01:00,Block B,2,208,Mess,Food was served cold at dinner,Mess_Manager,75,Adjusted warmer temperature with mess supervisor,0
+HST-1077,f4fb0cc2135b,2026-11-23 05:00,Block A,1,103,Wi-Fi,"Wi-Fi completely dead after 9 PM, cannot attend online class",IT_Tech_1,15,Restarted access point router,1
+HST-1219,711b6fa9a02e,2026-11-23 17:00,Block B,3,308,Carpentry,Study chair leg is loose,Carpenter_1,149,Tightened screws and reinforced joint,0
+HST-1318,e67ffe7c3d09,2026-11-23 18:00,Block C,3,305,Electrical,Tube light flickering in room,Electrician_1,131,Replaced tube light and starter,0
+HST-1199,c2bce6811d64,2026-11-23 19:00,Block A,2,202,Electrical,Tube light flickering in room,Electrician_1,164,Replaced tube light and starter,0
+HST-1393,f0bad5223872,2026-11-23 19:00,Block B,2,209,Mess,Food was served cold at dinner,Mess_Manager,68,Adjusted warmer temperature with mess supervisor,0
+HST-1593,696b7eeef3c9,2026-11-23 20:00,Block B,2,206,Wi-Fi,LAN port not working in room,IT_Tech_2,157,Crimped new RJ45 connector and tested speed,0
+HST-1486,5c051bfd754f,2026-11-23 22:00,Block B,2,202,Carpentry,Study chair leg is loose,Carpenter_1,93,Tightened screws and reinforced joint,0
+HST-1132,4d5fb018c8db,2026-11-23 23:00,Block C,2,308,Plumbing,Stomach ache after drinking water from Block C floor cooler,Plumber_1,25,Flushed tap line briefly,1
+HST-1353,7c45a35054b4,2026-11-24 00:00,Block B,2,206,Electrical,Tube light flickering in room,Electrician_1,147,Replaced tube light and starter,0
+HST-1188,84196ac8705d,2026-11-24 01:00,Block C,3,302,Plumbing,Leaking tap in washroom sink,Plumber_2,136,Replaced rubber washer and tightened valve,0
+HST-1163,e4b1d0d1f40b,2026-11-24 02:00,Block C,1,106,Plumbing,Muddy brownish water coming from bathroom tap,Plumber_1,16,Flushed tap line briefly,1
+HST-1209,6a87fced762d,2026-11-24 02:00,Block C,3,301,Electrical,Tube light flickering in room,Electrician_1,121,Replaced tube light and starter,0
+HST-1498,75a6c011dc5e,2026-11-24 04:00,Block C,3,309,Electrical,Tube light flickering in room,Electrician_1,107,Replaced tube light and starter,0
+HST-1060,9fe82585e35c,2026-11-24 16:00,Block B,3,307,Electrical,"MCB tripped while using laptop charger, no power",Electrician_2,3,Reset MCB switch,1
+HST-1337,0e6bf0a80760,2026-11-24 16:00,Block B,3,301,Wi-Fi,LAN port not working in room,IT_Tech_2,93,Crimped new RJ45 connector and tested speed,0
+HST-1533,c6b09cdad476,2026-11-24 17:00,Block C,1,107,Wi-Fi,LAN port not working in room,IT_Tech_2,158,Crimped new RJ45 connector and tested speed,0
+HST-1549,911da3228912,2026-11-24 21:00,Block A,1,108,Plumbing,Leaking tap in washroom sink,Plumber_2,83,Replaced rubber washer and tightened valve,0
+HST-1542,5ad1c1033100,2026-11-24 22:00,Block B,1,106,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,65,Cleaned corridor and scheduled extra pickup,0
+HST-1215,debe8dac063c,2026-11-24 23:00,Block A,3,305,Housekeeping,Corridor dustbin overflowing,Housekeeping_1,56,Cleaned corridor and scheduled extra pickup,0
+HST-1138,b7ce092da11b,2026-11-25 00:00,Block C,3,308,Plumbing,Bad odor and tiny particles in drinking water dispenser,Plumber_1,22,Flushed tap line briefly,1
+HST-1291,e8b7be2d4929,2026-11-25 01:00,Block A,3,307,Plumbing,Leaking tap in washroom sink,Plumber_2,166,Replaced rubber washer and tightened valve,0
+HST-1134,44d3ec2da21e,2026-11-25 02:00,Block C,2,308,Plumbing,"Yellowish dirty water in sink, unusable for brushing",Plumber_1,23,Flushed tap line briefly,1
+HST-1100,c59952f9d81c,2026-11-25 05:00,Block A,2,108,Wi-Fi,Severe packet loss and slow Wi-Fi every evening,IT_Tech_1,6,Restarted access point router,1
+HST-1165,9f36c3e892a9,2026-11-25 14:00,Block C,2,106,Plumbing,Tap water smells weird and foul in Block C washroom,Plumber_1,14,Flushed tap line briefly,1
+HST-1324,d5c475f35274,2026-11-25 18:00,Block A,3,303,Mess,Food was served cold at dinner,Mess_Manager,39,Adjusted warmer temperature with mess supervisor,0
+HST-1049,f403c7d93216,2026-11-25 19:00,Block B,3,304,Electrical,Lights flickered and entire floor lost power again,Electrician_2,6,Reset MCB switch,1
+HST-1378,f2216b6e26d0,2026-11-25 20:00,Block C,1,108,Mess,Food was served cold at dinner,Mess_Manager,69,Adjusted warmer temperature with mess supervisor,0
+HST-1388,4f50b2beaab1,2026-11-26 01:00,Block A,2,203,Mess,Food was served cold at dinner,Mess_Manager,98,Adjusted warmer temperature with mess supervisor,0
