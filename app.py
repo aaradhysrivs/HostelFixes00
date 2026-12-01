@@ -91,6 +91,11 @@ st.stop()
 
 # --- LOGGED-IN SIDEBAR BADGE & LOGOUT ---
 current_user = st.session_state.user
+if not isinstance(st.session_state.user, dict) or "full_name" not in st.session_state.user:
+    st.session_state.user = None
+    st.rerun()
+
+current_user = st.session_state.user
 with st.sidebar:
     st.markdown(f"**👤 {current_user['full_name']}**")
     st.caption(f"{current_user['role']} • {current_user['block']}")
