@@ -61,3 +61,18 @@ def test_inference_speed():
     )
     elapsed = time.perf_counter() - start
     assert elapsed < 0.5, f"Inference too slow: {elapsed:.3f}s"
+    from auth import _hash_password, _verify_password, signup_user, login_user
+from validator import sanitize_text
+
+
+def test_pbkdf2_password_hashing():
+    hashed = _hash_password("SecurePass@2026")
+    assert ":" in hashed
+    assert _verify_password("SecurePass@2026", hashed) is True
+    assert _verify_password("WrongPass@2026", hashed) is False
+
+
+def test_input_sanitization():
+    dirty = "<script>alert('xss')</script> Water pipe leaking in Block B"
+    cleaned = sanitize_text(dirty)
+    assert "<script>" not in cleaned
